@@ -5,6 +5,7 @@ AddType image/webp .webp
 AddType font/woff2 .woff2
 RewriteEngine On
 RewriteRule ^\.well-known/ - [L]
+RewriteRule ^\.ftp-deploy - [R=404,L]
 RewriteCond %{HTTPS} off
 RewriteCond %{HTTP:X-Forwarded-Proto} !https
 RewriteRule ^ https://fadiatours.com%{REQUEST_URI} [L,R=301]
