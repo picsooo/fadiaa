@@ -1,0 +1,27 @@
+{
+  "name": "w",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fontsource-variable/alexandria": "^6.0.1",
+    "@fontsource-variable/markazi-text": "^6.0.1",
+    "@fontsource-variable/readex-pro": "^6.0.1",
+    "@fontsource-variable/reem-kufi": "^6.0.1",
+    "@fontsource/amiri": "^6.0.0",
+    "@fontsource/aref-ruqaa": "^6.0.0",
+    "@fontsource/ibm-plex-sans-arabic": "^6.0.0",
+    "clean-css-cli": "^5.6.3",
+    "d3-geo": "^3.1.2",
+    "html-minifier-terser": "^8.0.0",
+    "javascript-obfuscator": "^5.12.3",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  }
+}

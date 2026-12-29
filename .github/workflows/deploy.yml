@@ -1,0 +1,51 @@
+name: Mise en ligne sur fadiatours.com
+on:
+  push:
+    branches: [main]
+    paths: ['public/**', '.github/workflows/deploy.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      FTP_SERVER: ${{ secrets.FTP_SERVER }}
+      FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+      FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+      FTP_DIR: ${{ secrets.FTP_DIR }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Vérifier les secrets
+        run: |
+          for v in FTP_SERVER FTP_USERNAME FTP_PASSWORD; do
+            if [ -z "${!v}" ]; then echo "::error::Secret manquant : $v (Settings > Secrets and variables > Actions)"; exit 1; fi
+          done
+      - name: Trouver le dossier du site
+        id: root
+        run: |
+          set -o pipefail
+          if [ -n "$FTP_DIR" ]; then echo "dir=${FTP_DIR%/}/" >> "$GITHUB_OUTPUT"; exit 0; fi
+          for i in 1 2 3; do
+            if LIST=$(curl -sS --max-time 30 --ssl-reqd --insecure --list-only --user "$FTP_USERNAME:$FTP_PASSWORD" "ftp://$FTP_SERVER/" | tr -d '\r'); then
+              if echo "$LIST" | grep -qx 'public_html'; then echo "dir=public_html/" >> "$GITHUB_OUTPUT"; else echo "dir=./" >> "$GITHUB_OUTPUT"; fi
+              exit 0
+            fi
+            sleep 8
+          done
+          echo "::error::Connexion FTP impossible : vérifier les 3 secrets, ou l'hébergeur bloque GitHub"
+          exit 1
+      - name: Envoyer le site
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          security: loose
+          local-dir: ./public/
+          server-dir: ${{ steps.root.outputs.dir }}
