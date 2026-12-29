@@ -8,5 +8,5 @@ return [
     'driver' => 'sqlite',
     'dir' => $dir,
     'sqlite_file' => $dir . '/.ht.site.sqlite',
-    'setup_hash' => '$2y$10$xR1qHbOVROa0qYRPSTEleutIyf.Gw.8IcKZEpBkTYQ4QzGHtKyXIq',
+    'setup_hash' => '$2y$10$IhLrmDSe1hhGZ5vIbERNC.qQZxEmLg4UqkgEp7NQzkdbnWhdLRnLC',
 ];
