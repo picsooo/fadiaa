@@ -163,8 +163,9 @@
 {
 "k": "hotel",
 "label": "Hôtel à La Mecque",
-"type": "ref",
-"coll": "hotels"
+"type": "combo",
+"coll": "hotels",
+"hint": "Écrivez n'importe quel hôtel. Pour lui ajouter une photo et une présentation, créez-le avec le même nom dans « Hôtels »."
 },
 {
 "k": "hotel_medine",

@@ -15,6 +15,7 @@ function R_load(): array {
     $D = ['txt' => []];
     try {
         foreach ($colls as $c) $D[$c] = items($c);
+        $D['cache'] = array_filter(items('hotels', true), fn($h) => !$h['_active']);
         foreach ($secs as $s) $D[$s] = kv_get('c:' . $s, []);
         foreach (array_keys(wm_texts()) as $pg) $D['txt'][$pg] = kv_get('c:txt_' . $pg, []);
     } catch (Throwable $x) {
@@ -30,7 +31,7 @@ function R_load(): array {
         $o['rooms'] = []; foreach (R_ROOMS as $k => $l) if (!empty($o[$k])) $o['rooms'][] = [$k, $l, (float)$o[$k]];
         if (!$o['rooms']) continue; // pas de prix : pas encore publié
         $o['min'] = min(array_column($o['rooms'], 2));
-        $o['h'] = $D['H'][$o['hotel']] ?? ['nom' => '', 'distance' => '', 'image' => '', 'id' => ''];
+        $o['h'] = R_hotel((string)($o['hotel'] ?? ''), $D);
         $o['full'] = ($o['statut'] ?? '') === 'complet';
         $o['ro'] = R_ROUTE[$o['route'] ?? ''] ?? '';
         $o['court'] = trim(preg_replace('/\s*20\d\d$/', '', $o['date']));
@@ -40,6 +41,20 @@ function R_load(): array {
     $op = array_filter($out, fn($o) => !$o['full']) ?: $out; // prix d'appel : départs encore ouverts
     $D['min'] = $op ? min(array_column($op, 'min')) : 0;
     return $D;
+}
+
+function R_nom($s): string { return preg_replace('/^فندق /u', '', preg_replace('/\s+/u', ' ', trim((string)$s))); }
+/** Hôtel d'un départ : fiche existante (identifiant ou nom), sinon nom écrit librement par l'agence. */
+function R_hotel(string $v, array &$D): array {
+    $vide = ['id' => '', 'nom' => '', 'distance' => '', 'adresse' => '', 'badge' => '', 'note_prix' => '', 'description' => '', 'image' => '', 'photos' => []];
+    if (isset($D['H'][$v])) return $D['H'][$v] + $vide;
+    $n = R_nom($v); if ($n === '') return $vide;
+    foreach ($D['H'] as $h) if (R_nom($h['nom']) === $n) return $h + $vide;
+    foreach ($D['cache'] ?? [] as $h) if ($h['id'] === $v || R_nom($h['nom']) === $n) return ['nom' => R_nom($h['nom'])] + $vide; // fiche masquée : nom seul
+    if (preg_match('/^(rawaat|manazil|makarem|fondok-\d{4})$/', $v)) return $vide;
+    $h = ['id' => 'h-' . substr(md5($n), 0, 8), 'nom' => $n] + $vide;
+    $D['H'][$h['id']] = $h; $D['hotels'][] = $h;
+    return $h;
 }
 
 /** Texte saisi -> HTML : échappement, [texte](lien), jetons {prix_min}… */

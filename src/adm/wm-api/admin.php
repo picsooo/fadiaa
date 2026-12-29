@@ -117,7 +117,12 @@ case 'item_save': {
     }
     json_out(['ok' => true]);
 }
-case 'item_delete': { $pdo->prepare('DELETE FROM wm_items WHERE id=? AND coll=?')->execute([(int)($b['_id'] ?? 0), (string)($b['c'] ?? '')]); json_out(['ok' => true]); }
+case 'item_delete': {
+    if (($b['c'] ?? '') === 'hotels') foreach (items('hotels', true) as $h) if ($h['_id'] === (int)($b['_id'] ?? 0)) { // les départs gardent le nom de l'hôtel supprimé
+        $up = $pdo->prepare('UPDATE wm_items SET data=? WHERE id=?');
+        foreach (items('rihlat', true) as $o) if (($o['hotel'] ?? '') === $h['id']) { $i = $o['_id']; unset($o['id'], $o['_id'], $o['_active']); $o['hotel'] = $h['nom']; $up->execute([json_encode($o, JSON_UNESCAPED_UNICODE), $i]); }
+    }
+     $pdo->prepare('DELETE FROM wm_items WHERE id=? AND coll=?')->execute([(int)($b['_id'] ?? 0), (string)($b['c'] ?? '')]); json_out(['ok' => true]); }
 case 'items_order': {
     $up = $pdo->prepare('UPDATE wm_items SET sort=? WHERE id=? AND coll=?');
     foreach ((array)($b['ids'] ?? []) as $i => $id) $up->execute([$i, (int)$id, (string)($b['c'] ?? '')]);
