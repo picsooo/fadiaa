@@ -203,7 +203,7 @@ for k,v in PG.items():
         T='فاديا تورز | '+t if k=='index' else (t if t=='فاديا تورز' else t+' | فاديا تورز')
         u=DOM+('' if k=='index' else k+'.html')
         og='' if k=='404' else f'<link rel="canonical" href="{u}"><meta property="og:type" content="website"><meta property="og:title" content="{T}"><meta property="og:description" content="{ds}"><meta property="og:url" content="{u}"><meta property="og:image" content="{DOM}a/haram.webp">'
-        v=v.replace(WM,'').replace('<meta name="robots" content="noindex,nofollow,noarchive,noimageindex">','<meta name="robots" content="noindex">' if k=='404' else '').replace('<title>Fadia Tours</title>',f'<title>{T}</title><meta name="description" content="{ds}">{og}').replace('</footer>','</footer><a class="wmd" dir="ltr" href="https://www.webminds.dz" target="_blank" rel="noopener"><span class="w"><span class="wn"><small>Dev by</small><strong>Webminds</strong></span><span class="wu">www.webminds.dz</span></span></a>')
+        v=v.replace(WM,'').replace('<meta name="robots" content="noindex,nofollow,noarchive,noimageindex">','<meta name="robots" content="noindex">' if k=='404' else '').replace('<title>Fadia Tours</title>',f'<title>{T}</title><meta name="description" content="{ds}">{og}').replace('</footer>','<div class="w"><a class="wmd" dir="ltr" href="https://www.webminds.dz" target="_blank" rel="noopener"><span>Dev by <strong>Webminds</strong></span><i></i><span class="wu">www.webminds.dz</span></a></div></footer>')
     PG[k]=v
 for f in glob.glob('p/*.html'):os.remove(f)
 os.makedirs('raw/m',exist_ok=True)
