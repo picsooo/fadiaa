@@ -1,0 +1,4 @@
+<FilesMatch "^(?!(page|admin|submit)\.php$).*$">
+  Require all denied
+</FilesMatch>
+Options -Indexes

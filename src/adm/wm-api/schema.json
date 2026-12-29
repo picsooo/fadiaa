@@ -1,0 +1,2319 @@
+{
+"site": "فاديا تورز",
+"site_url": "../",
+"forms": {
+"demandes": {
+"label": "Demandes",
+"icon": "users",
+"title": [
+"nom"
+],
+"list": [
+"objet",
+"tel"
+],
+"stats": [
+"objet"
+],
+"statuses": [
+[
+"new",
+"Nouvelle"
+],
+[
+"preparing",
+"En cours"
+],
+[
+"confirmed",
+"Confirmée"
+],
+[
+"cancelled",
+"Annulée"
+]
+],
+"fields": [
+{
+"k": "nom",
+"label": "Nom"
+},
+{
+"k": "tel",
+"label": "Téléphone",
+"type": "tel"
+},
+{
+"k": "objet",
+"label": "Objet"
+}
+]
+}
+},
+"collections": {
+"rihlat": {
+"label": "Départs Omra",
+"icon": "cal",
+"title": "titre",
+"subtitle": "date",
+"image": "image",
+"slug": "omra",
+"dup": true,
+"fields": [
+{
+"k": "titre",
+"label": "Titre",
+"required": true,
+"hint": "Ex. عمرة شعبان، 31 جانفي"
+},
+{
+"k": "statut",
+"label": "Statut",
+"type": "select",
+"options": [
+[
+"ouvert",
+"Ouvert à la réservation"
+],
+[
+"complet",
+"Complet"
+]
+]
+},
+{
+"k": "saison",
+"label": "Saison",
+"type": "select",
+"options": [
+[
+"rajab",
+"Rajab"
+],
+[
+"chaaban",
+"Chaabane"
+],
+[
+"ramadan",
+"Ramadan"
+],
+[
+"chawwal",
+"Chawwal"
+],
+[
+"printemps",
+"Vacances de printemps"
+],
+[
+"ete",
+"Été"
+],
+[
+"mouloud",
+"Mouloud"
+],
+[
+"hiver",
+"Vacances d'hiver"
+]
+]
+},
+{
+"k": "periode",
+"label": "Période (texte court)",
+"hint": "Ex. أوائل رمضان"
+},
+{
+"k": "date",
+"label": "Date de départ",
+"required": true,
+"hint": "Ex. 31 جانفي 2027"
+},
+{
+"k": "duree",
+"label": "Durée",
+"hint": "Ex. 16 يوما / 15 ليلة"
+},
+{
+"k": "compagnie",
+"label": "Vol",
+"hint": "Ex. الخطوط الجوية الجزائرية"
+},
+{
+"k": "route",
+"label": "Trajet",
+"type": "select",
+"options": [
+[
+"mj",
+"Médine puis retour de Djeddah"
+],
+[
+"jm",
+"Djeddah puis retour de Médine"
+],
+[
+"",
+"À préciser"
+]
+]
+},
+{
+"k": "hotel",
+"label": "Hôtel à La Mecque",
+"type": "ref",
+"coll": "hotels"
+},
+{
+"k": "hotel_medine",
+"label": "Hôtel à Médine"
+},
+{
+"k": "nuits_makka",
+"label": "Nuits à La Mecque",
+"type": "number"
+},
+{
+"k": "nuits_medine",
+"label": "Nuits à Médine",
+"type": "number"
+},
+{
+"k": "p5",
+"label": "Prix chambre quintuple (DA)",
+"type": "number",
+"hint": "Laissez vide si cette chambre n'est pas proposée."
+},
+{
+"k": "p4",
+"label": "Prix chambre quadruple (DA)",
+"type": "number"
+},
+{
+"k": "p3",
+"label": "Prix chambre triple (DA)",
+"type": "number"
+},
+{
+"k": "p2",
+"label": "Prix chambre double (DA)",
+"type": "number"
+},
+{
+"k": "prix_initial",
+"label": "Prix « à partir de »",
+"type": "bool"
+},
+{
+"k": "enfants",
+"label": "Appliquer les tarifs enfants et repas",
+"type": "bool"
+},
+{
+"k": "resume",
+"label": "Phrase de présentation",
+"type": "textarea"
+},
+{
+"k": "image",
+"label": "Photo",
+"type": "image"
+},
+{
+"k": "inclus",
+"label": "Le prix comprend",
+"type": "list"
+}
+]
+},
+"hotels": {
+"label": "Hôtels",
+"icon": "book",
+"title": "nom",
+"subtitle": "distance",
+"image": "image",
+"slug": "fondok",
+"fields": [
+{
+"k": "nom",
+"label": "Nom de l'hôtel",
+"required": true
+},
+{
+"k": "distance",
+"label": "Distance du Haram",
+"hint": "Ex. 300 متر من الحرم"
+},
+{
+"k": "adresse",
+"label": "Adresse ou emplacement"
+},
+{
+"k": "badge",
+"label": "Étiquette",
+"hint": "Ex. سعر اقتصادي"
+},
+{
+"k": "note_prix",
+"label": "Texte à côté des prix",
+"type": "textarea"
+},
+{
+"k": "description",
+"label": "Présentation",
+"type": "textarea"
+},
+{
+"k": "image",
+"label": "Photo principale",
+"type": "image"
+},
+{
+"k": "photos",
+"label": "Autres photos",
+"type": "images"
+}
+]
+},
+"visas": {
+"label": "Fiches visa",
+"icon": "file",
+"title": "nom",
+"subtitle": "duree",
+"image": "image",
+"slug": "visa",
+"url": true,
+"fields": [
+{
+"k": "nom",
+"label": "Nom court (menu)",
+"required": true
+},
+{
+"k": "titre",
+"label": "Titre de la page",
+"required": true
+},
+{
+"k": "intro",
+"label": "Présentation",
+"type": "textarea"
+},
+{
+"k": "procedure",
+"label": "Procédure"
+},
+{
+"k": "duree",
+"label": "Durée de séjour"
+},
+{
+"k": "passeport",
+"label": "Validité du passeport"
+},
+{
+"k": "prix",
+"label": "Prix affiché",
+"hint": "Laissez vide pour afficher « اسأل الوكالة »."
+},
+{
+"k": "image",
+"label": "Photo",
+"type": "image"
+},
+{
+"k": "infos",
+"label": "Informations principales",
+"type": "rows",
+"fields": [
+{
+"k": "l",
+"label": "Intitulé"
+},
+{
+"k": "v",
+"label": "Valeur"
+}
+]
+},
+{
+"k": "documents",
+"label": "Documents demandés",
+"type": "list"
+},
+{
+"k": "profils",
+"label": "Documents selon la situation",
+"type": "rows",
+"fields": [
+{
+"k": "profil",
+"label": "Situation"
+},
+{
+"k": "documents",
+"label": "Un document par ligne",
+"type": "textarea"
+}
+]
+},
+{
+"k": "pays",
+"label": "Pays au choix",
+"type": "list"
+},
+{
+"k": "etapes",
+"label": "Étapes",
+"type": "rows",
+"fields": [
+{
+"k": "titre",
+"label": "Titre"
+},
+{
+"k": "texte",
+"label": "Texte",
+"type": "textarea"
+}
+]
+},
+{
+"k": "attention",
+"label": "Points de vigilance",
+"type": "list"
+},
+{
+"k": "faq",
+"label": "Questions fréquentes",
+"type": "rows",
+"fields": [
+{
+"k": "q",
+"label": "Question"
+},
+{
+"k": "r",
+"label": "Réponse",
+"type": "textarea"
+}
+]
+}
+]
+},
+"faq": {
+"label": "Questions fréquentes",
+"icon": "page",
+"title": "question",
+"subtitle": "groupe",
+"fields": [
+{
+"k": "question",
+"label": "Question",
+"required": true
+},
+{
+"k": "reponse",
+"label": "Réponse",
+"type": "textarea",
+"required": true
+},
+{
+"k": "groupe",
+"label": "Groupe",
+"hint": "Les questions du même groupe sont affichées ensemble."
+}
+]
+}
+},
+"pages": [
+{
+"label": "Tarifs enfants et repas",
+"sections": [
+{
+"k": "tarifs",
+"label": "Tarifs enfants et repas",
+"fields": [
+{
+"k": "repas",
+"label": "Repas à La Mecque, par personne (DA)",
+"type": "number"
+},
+{
+"k": "enfant_lit",
+"label": "Enfant avec lit : réduction sur le prix adulte (DA)",
+"type": "number"
+},
+{
+"k": "enfant_sans_lit",
+"label": "Enfant sans lit, moins de 12 ans (DA)",
+"type": "number"
+},
+{
+"k": "bebe",
+"label": "Bébé, moins de 2 ans (DA)",
+"type": "number"
+}
+]
+},
+{
+"k": "documents",
+"label": "Documents demandés pour l'Omra",
+"fields": [
+{
+"k": "liste",
+"label": "Documents",
+"type": "list"
+}
+]
+}
+]
+},
+{
+"label": "Coordonnées",
+"sections": [
+{
+"k": "contact",
+"label": "Coordonnées",
+"fields": [
+{
+"k": "tel",
+"label": "Téléphone et WhatsApp",
+"hint": "Tous les boutons WhatsApp du site utilisent ce numéro."
+},
+{
+"k": "saoudie",
+"label": "Mobile en Arabie saoudite"
+},
+{
+"k": "adresse",
+"label": "Adresse du siège"
+},
+{
+"k": "fixe",
+"label": "Téléphone du siège"
+},
+{
+"k": "email",
+"label": "E-mail du siège"
+},
+{
+"k": "gps",
+"label": "Position GPS du siège",
+"hint": "Ex. 36.736012,3.033477"
+},
+{
+"k": "adresse2",
+"label": "Adresse de Boufarik"
+},
+{
+"k": "fixe2",
+"label": "Téléphone de Boufarik"
+},
+{
+"k": "email2",
+"label": "E-mail de Boufarik"
+},
+{
+"k": "maps2",
+"label": "Adresse de Boufarik pour Google Maps"
+}
+]
+}
+]
+},
+{
+"label": "Page d'accueil",
+"page": true,
+"sections": [
+{
+"k": "txt_index",
+"label": "Textes et photos de la page",
+"fields": [
+{
+"k": "i4f684cd4",
+"label": "Photo",
+"type": "image"
+},
+{
+"k": "td195b3b3",
+"label": "Grand titre"
+},
+{
+"k": "t21eea32e",
+"label": "Texte",
+"type": "textarea",
+"hint": "Astuce : {prix_min} affiche automatiquement le prix le plus bas, {nb} le nombre de départs."
+},
+{
+"k": "t39d1dadd",
+"label": "Titre"
+},
+{
+"k": "t452672fb",
+"label": "Titre"
+},
+{
+"k": "t7c713e4c",
+"label": "Texte"
+},
+{
+"k": "i21b890e3",
+"label": "Photo",
+"type": "image"
+},
+{
+"k": "t4b3b7529",
+"label": "Titre"
+},
+{
+"k": "ta29b5f8b",
+"label": "Texte"
+},
+{
+"k": "t77846551",
+"label": "Titre"
+},
+{
+"k": "tcbb45242",
+"label": "Titre"
+},
+{
+"k": "i7f2157b5",
+"label": "Photo",
+"type": "image"
+},
+{
+"k": "t3fa7b263",
+"label": "Sous-titre"
+},
+{
+"k": "t05564c90",
+"label": "Texte"
+},
+{
+"k": "idc226865",
+"label": "Photo",
+"type": "image"
+},
+{
+"k": "t67dd3ed6",
+"label": "Sous-titre"
+},
+{
+"k": "t0ef1b48d",
+"label": "Texte"
+},
+{
+"k": "i8d81eebe",
+"label": "Photo",
+"type": "image"
+},
+{
+"k": "t4fbdfcc8",
+"label": "Sous-titre"
+},
+{
+"k": "t3a8445a6",
+"label": "Texte"
+},
+{
+"k": "ibc429fa6",
+"label": "Photo",
+"type": "image"
+},
+{
+"k": "t5fb06450",
+"label": "Sous-titre"
+},
+{
+"k": "t6c84986c",
+"label": "Texte"
+},
+{
+"k": "t4b6a29dc",
+"label": "Titre"
+},
+{
+"k": "tb8880911",
+"label": "Sous-titre"
+},
+{
+"k": "t7fa9c7cc",
+"label": "Texte"
+},
+{
+"k": "tbe1f51b3",
+"label": "Sous-titre"
+},
+{
+"k": "tb66e99c6",
+"label": "Texte"
+},
+{
+"k": "t28113d98",
+"label": "Sous-titre"
+},
+{
+"k": "tcd429dff",
+"label": "Texte"
+},
+{
+"k": "t5a31423b",
+"label": "Sous-titre"
+},
+{
+"k": "t9e86fb78",
+"label": "Texte"
+},
+{
+"k": "te7dfa5af",
+"label": "Titre"
+},
+{
+"k": "t80a06484",
+"label": "Sous-titre"
+},
+{
+"k": "t08aeccca",
+"label": "Sous-titre"
+},
+{
+"k": "t02cddc67",
+"label": "Intitulé"
+},
+{
+"k": "t1b505908",
+"label": "Intitulé"
+}
+]
+}
+]
+},
+{
+"label": "Omra, tous les départs",
+"page": true,
+"sections": [
+{
+"k": "txt_omra",
+"label": "Textes et photos de la page",
+"fields": [
+{
+"k": "t947b81ad",
+"label": "Grand titre"
+},
+{
+"k": "t55f23792",
+"label": "Texte",
+"type": "textarea",
+"hint": "Astuce : {prix_min} affiche automatiquement le prix le plus bas, {nb} le nombre de départs."
+},
+{
+"k": "ic5d016b4",
+"label": "Photo",
+"type": "image"
+},
+{
+"k": "t7e1c8cee",
+"label": "Tableau, en-tête"
+},
+{
+"k": "ta318c7b5",
+"label": "Tableau, en-tête"
+},
+{
+"k": "t09a2faaa",
+"label": "Tableau, en-tête"
+},
+{
+"k": "tfcfc1b87",
+"label": "Tableau, en-tête"
+},
+{
+"k": "t83fc1219",
+"label": "Tableau, en-tête"
+},
+{
+"k": "t19847ca5",
+"label": "Texte"
+},
+{
+"k": "t0c1e2866",
+"label": "Titre"
+},
+{
+"k": "t271a8e2d",
+"label": "Texte"
+},
+{
+"k": "t8b332f1d",
+"label": "Tableau, en-tête"
+},
+{
+"k": "td0da88d3",
+"label": "Tableau, en-tête"
+},
+{
+"k": "t027ee635",
+"label": "Tableau, en-tête"
+},
+{
+"k": "t30167ec8",
+"label": "Tableau"
+},
+{
+"k": "t3bfe2465",
+"label": "Tableau"
+},
+{
+"k": "t251db124",
+"label": "Tableau, en-tête"
+},
+{
+"k": "t89350138",
+"label": "Tableau"
+},
+{
+"k": "t2ddbb716",
+"label": "Tableau"
+},
+{
+"k": "t5bdd8b8a",
+"label": "Tableau, en-tête"
+},
+{
+"k": "tef0290e5",
+"label": "Tableau"
+},
+{
+"k": "t6a124388",
+"label": "Tableau"
+},
+{
+"k": "tbbe72f03",
+"label": "Tableau, en-tête"
+},
+{
+"k": "t30cc054a",
+"label": "Tableau"
+},
+{
+"k": "t74718b5a",
+"label": "Tableau"
+},
+{
+"k": "t0519e5f0",
+"label": "Titre"
+},
+{
+"k": "tdfb2175b",
+"label": "Texte"
+},
+{
+"k": "tfefb3dc4",
+"label": "Sous-titre"
+},
+{
+"k": "t6fc1a5b8",
+"label": "Texte"
+},
+{
+"k": "t26f37d32",
+"label": "Sous-titre"
+},
+{
+"k": "ted5ba5f9",
+"label": "Texte"
+},
+{
+"k": "t723314cb",
+"label": "Sous-titre"
+},
+{
+"k": "te32054ce",
+"label": "Texte"
+},
+{
+"k": "t0b8df62c",
+"label": "Sous-titre"
+},
+{
+"k": "t15ea9bbb",
+"label": "Texte"
+},
+{
+"k": "t3ee6c98e",
+"label": "Titre"
+}
+]
+}
+]
+},
+{
+"label": "Omra VIP",
+"page": true,
+"sections": [
+{
+"k": "txt_omra-vip",
+"label": "Textes et photos de la page",
+"fields": [
+{
+"k": "td0fad61f",
+"label": "Grand titre"
+},
+{
+"k": "ta29b5f8b",
+"label": "Texte"
+},
+{
+"k": "i7d397e5a",
+"label": "Photo",
+"type": "image"
+},
+{
+"k": "tc7acd71f",
+"label": "Titre"
+},
+{
+"k": "tf268ab5d",
+"label": "Intitulé"
+},
+{
+"k": "t013f03ee",
+"label": "Valeur"
+},
+{
+"k": "t13c76370",
+"label": "Intitulé"
+},
+{
+"k": "tce73a948",
+"label": "Valeur"
+},
+{
+"k": "td6521e10",
+"label": "Intitulé"
+},
+{
+"k": "ta40eb691",
+"label": "Valeur"
+},
+{
+"k": "t86dda52e",
+"label": "Intitulé"
+},
+{
+"k": "t8daab52a",
+"label": "Valeur"
+},
+{
+"k": "t78d663e0",
+"label": "Intitulé"
+},
+{
+"k": "tf9363331",
+"label": "Valeur"
+},
+{
+"k": "t9ed8ff7d",
+"label": "Intitulé"
+},
+{
+"k": "t523dacb2",
+"label": "Valeur"
+},
+{
+"k": "tb3cbbe9f",
+"label": "Titre"
+},
+{
+"k": "t1d5b5e88",
+"label": "Tableau, en-tête"
+},
+{
+"k": "t5e59616f",
+"label": "Tableau, en-tête"
+},
+{
+"k": "t72255e77",
+"label": "Tableau, en-tête"
+},
+{
+"k": "t7fbc4169",
+"label": "Tableau"
+},
+{
+"k": "t0092d8c7",
+"label": "Tableau"
+},
+{
+"k": "t8e6a8f93",
+"label": "Tableau, en-tête"
+},
+{
+"k": "t3137f3ee",
+"label": "Tableau"
+},
+{
+"k": "tb327b34e",
+"label": "Tableau, en-tête"
+},
+{
+"k": "t1626e92a",
+"label": "Tableau"
+},
+{
+"k": "tc8618dc8",
+"label": "Tableau"
+},
+{
+"k": "tbbe72f03",
+"label": "Tableau, en-tête"
+},
+{
+"k": "tbd7ccf47",
+"label": "Tableau"
+},
+{
+"k": "t5143ed84",
+"label": "Tableau"
+},
+{
+"k": "t3abc7c54",
+"label": "Titre"
+},
+{
+"k": "t23da9d62",
+"label": "Sous-titre"
+},
+{
+"k": "tcb27531f",
+"label": "Texte"
+},
+{
+"k": "tda3e9fb7",
+"label": "Sous-titre"
+},
+{
+"k": "t9ed639a8",
+"label": "Texte"
+},
+{
+"k": "te1c1875a",
+"label": "Sous-titre"
+},
+{
+"k": "t0278264b",
+"label": "Texte"
+},
+{
+"k": "tc6fedda0",
+"label": "Sous-titre"
+},
+{
+"k": "tafafae1b",
+"label": "Texte"
+},
+{
+"k": "t44584564",
+"label": "Titre"
+},
+{
+"k": "t5d161975",
+"label": "Ligne de liste"
+},
+{
+"k": "t79478f00",
+"label": "Ligne de liste"
+},
+{
+"k": "tfab6dee7",
+"label": "Ligne de liste"
+},
+{
+"k": "t51663d74",
+"label": "Ligne de liste"
+},
+{
+"k": "t499dec87",
+"label": "Sous-titre"
+}
+]
+}
+]
+},
+{
+"label": "Page Hôtels",
+"page": true,
+"sections": [
+{
+"k": "txt_hotels",
+"label": "Textes et photos de la page",
+"fields": [
+{
+"k": "t6f7d9527",
+"label": "Grand titre"
+},
+{
+"k": "ta9ae3393",
+"label": "Texte"
+},
+{
+"k": "ia0174674",
+"label": "Photo",
+"type": "image"
+},
+{
+"k": "t0519e5f0",
+"label": "Titre"
+},
+{
+"k": "tfefb3dc4",
+"label": "Sous-titre"
+},
+{
+"k": "t6fc1a5b8",
+"label": "Texte"
+},
+{
+"k": "t26f37d32",
+"label": "Sous-titre"
+},
+{
+"k": "ted5ba5f9",
+"label": "Texte"
+},
+{
+"k": "t723314cb",
+"label": "Sous-titre"
+},
+{
+"k": "te32054ce",
+"label": "Texte"
+},
+{
+"k": "t0b8df62c",
+"label": "Sous-titre"
+},
+{
+"k": "t15ea9bbb",
+"label": "Texte"
+},
+{
+"k": "t59fb4b30",
+"label": "Titre"
+},
+{
+"k": "t06448bca",
+"label": "Texte"
+}
+]
+}
+]
+},
+{
+"label": "Visas",
+"page": true,
+"sections": [
+{
+"k": "txt_visas",
+"label": "Textes et photos de la page",
+"fields": [
+{
+"k": "t74e58c86",
+"label": "Grand titre"
+},
+{
+"k": "tbf9a842f",
+"label": "Texte",
+"type": "textarea"
+},
+{
+"k": "i5562274b",
+"label": "Photo",
+"type": "image"
+},
+{
+"k": "t1380b148",
+"label": "Titre"
+},
+{
+"k": "tab59e9de",
+"label": "Titre"
+},
+{
+"k": "tbed04c3f",
+"label": "Sous-titre"
+},
+{
+"k": "taaf6a479",
+"label": "Ligne de liste"
+},
+{
+"k": "t8e86be7f",
+"label": "Ligne de liste"
+},
+{
+"k": "t45db72c7",
+"label": "Ligne de liste"
+},
+{
+"k": "t4f523a24",
+"label": "Ligne de liste"
+},
+{
+"k": "t45202638",
+"label": "Sous-titre"
+},
+{
+"k": "tca71946f",
+"label": "Ligne de liste"
+},
+{
+"k": "t97f92051",
+"label": "Ligne de liste"
+},
+{
+"k": "t1a25dbe5",
+"label": "Ligne de liste"
+},
+{
+"k": "t80604122",
+"label": "Ligne de liste"
+},
+{
+"k": "t98577c67",
+"label": "Titre"
+},
+{
+"k": "t3a441456",
+"label": "Sous-titre"
+},
+{
+"k": "ta4a77d27",
+"label": "Texte"
+},
+{
+"k": "t26d0d29c",
+"label": "Sous-titre"
+},
+{
+"k": "t1740dbfe",
+"label": "Texte"
+},
+{
+"k": "t3faac9ff",
+"label": "Sous-titre"
+},
+{
+"k": "t0426c2ab",
+"label": "Texte",
+"type": "textarea"
+},
+{
+"k": "te6c8c6b2",
+"label": "Sous-titre"
+},
+{
+"k": "tbac86003",
+"label": "Texte"
+}
+]
+}
+]
+},
+{
+"label": "Services",
+"page": true,
+"sections": [
+{
+"k": "txt_services",
+"label": "Textes et photos de la page",
+"fields": [
+{
+"k": "t86507e84",
+"label": "Grand titre"
+},
+{
+"k": "t203a9332",
+"label": "Texte"
+},
+{
+"k": "i068a4ec4",
+"label": "Photo",
+"type": "image"
+},
+{
+"k": "t2d02c80c",
+"label": "Titre"
+},
+{
+"k": "i2832b886",
+"label": "Photo",
+"type": "image"
+},
+{
+"k": "t3fa7b263",
+"label": "Sous-titre"
+},
+{
+"k": "t05564c90",
+"label": "Texte"
+},
+{
+"k": "i8ad56347",
+"label": "Photo",
+"type": "image"
+},
+{
+"k": "t67dd3ed6",
+"label": "Sous-titre"
+},
+{
+"k": "t0ef1b48d",
+"label": "Texte"
+},
+{
+"k": "idf0e8023",
+"label": "Photo",
+"type": "image"
+},
+{
+"k": "t4fbdfcc8",
+"label": "Sous-titre"
+},
+{
+"k": "t3a8445a6",
+"label": "Texte"
+},
+{
+"k": "i6e8d8593",
+"label": "Photo",
+"type": "image"
+},
+{
+"k": "t5fb06450",
+"label": "Sous-titre"
+},
+{
+"k": "t6c84986c",
+"label": "Texte"
+},
+{
+"k": "i53dc9fc5",
+"label": "Photo",
+"type": "image"
+},
+{
+"k": "t0cefb6d1",
+"label": "Sous-titre"
+},
+{
+"k": "te13a62f7",
+"label": "Texte"
+},
+{
+"k": "if5054e55",
+"label": "Photo",
+"type": "image"
+},
+{
+"k": "t5d8db4b9",
+"label": "Sous-titre"
+},
+{
+"k": "tdb69ee7e",
+"label": "Texte"
+},
+{
+"k": "tf75a7870",
+"label": "Titre"
+},
+{
+"k": "tdb151a41",
+"label": "Texte"
+}
+]
+}
+]
+},
+{
+"label": "Billets d'avion",
+"page": true,
+"sections": [
+{
+"k": "txt_billets",
+"label": "Textes et photos de la page",
+"fields": [
+{
+"k": "t337645f2",
+"label": "Grand titre"
+},
+{
+"k": "t339c3367",
+"label": "Texte"
+},
+{
+"k": "i068a4ec4",
+"label": "Photo",
+"type": "image"
+},
+{
+"k": "t001a9a78",
+"label": "Titre"
+},
+{
+"k": "t26dc6ac9",
+"label": "Intitulé"
+},
+{
+"k": "t7a6c8dee",
+"label": "Valeur"
+},
+{
+"k": "t9f6807e8",
+"label": "Intitulé"
+},
+{
+"k": "t55227dd7",
+"label": "Valeur"
+},
+{
+"k": "t81f2b157",
+"label": "Intitulé"
+},
+{
+"k": "tc1516d1a",
+"label": "Valeur"
+},
+{
+"k": "t1136bbe4",
+"label": "Intitulé"
+},
+{
+"k": "t608f597d",
+"label": "Valeur"
+},
+{
+"k": "t2d4780b7",
+"label": "Titre"
+},
+{
+"k": "teec83829",
+"label": "Ligne de liste"
+},
+{
+"k": "tcd165d93",
+"label": "Ligne de liste"
+},
+{
+"k": "tc46e9252",
+"label": "Ligne de liste"
+},
+{
+"k": "t45fd5ea5",
+"label": "Ligne de liste"
+},
+{
+"k": "te7ef31a3",
+"label": "Titre"
+},
+{
+"k": "ta9acdc38",
+"label": "Ligne de liste"
+},
+{
+"k": "te70cec08",
+"label": "Ligne de liste",
+"type": "textarea"
+},
+{
+"k": "t36fe60ea",
+"label": "Ligne de liste"
+},
+{
+"k": "t9ae4bac7",
+"label": "Ligne de liste"
+},
+{
+"k": "t6030183b",
+"label": "Titre"
+},
+{
+"k": "t944590ef",
+"label": "Question"
+},
+{
+"k": "t149f6047",
+"label": "Texte",
+"type": "textarea"
+},
+{
+"k": "t4e1e2ffa",
+"label": "Question"
+},
+{
+"k": "tc453a82b",
+"label": "Texte",
+"type": "textarea"
+},
+{
+"k": "tbe1f51b3",
+"label": "Sous-titre"
+}
+]
+}
+]
+},
+{
+"label": "Réservation d'hôtel",
+"page": true,
+"sections": [
+{
+"k": "txt_reservation-hotel",
+"label": "Textes et photos de la page",
+"fields": [
+{
+"k": "te2428587",
+"label": "Grand titre"
+},
+{
+"k": "tb9d09c35",
+"label": "Texte"
+},
+{
+"k": "ia5f26554",
+"label": "Photo",
+"type": "image"
+},
+{
+"k": "te78c687a",
+"label": "Titre"
+},
+{
+"k": "tb5660d9f",
+"label": "Intitulé"
+},
+{
+"k": "t151f2c7f",
+"label": "Valeur"
+},
+{
+"k": "t86dda52e",
+"label": "Intitulé"
+},
+{
+"k": "t72b477cd",
+"label": "Valeur"
+},
+{
+"k": "t24252f6b",
+"label": "Intitulé"
+},
+{
+"k": "t1b7daceb",
+"label": "Valeur"
+},
+{
+"k": "tc2d13234",
+"label": "Intitulé"
+},
+{
+"k": "t3ddbfcb1",
+"label": "Valeur"
+},
+{
+"k": "t0cc41fde",
+"label": "Titre"
+},
+{
+"k": "t5871a0bb",
+"label": "Texte",
+"type": "textarea"
+},
+{
+"k": "tb3938bf9",
+"label": "Titre"
+},
+{
+"k": "tb064a87a",
+"label": "Texte",
+"type": "textarea"
+},
+{
+"k": "t136ebbab",
+"label": "Titre"
+},
+{
+"k": "t2fed1a6d",
+"label": "Ligne de liste"
+},
+{
+"k": "t506a5afa",
+"label": "Ligne de liste"
+},
+{
+"k": "tf897d1da",
+"label": "Ligne de liste"
+},
+{
+"k": "tbe1f51b3",
+"label": "Sous-titre"
+}
+]
+}
+]
+},
+{
+"label": "Train Haramain",
+"page": true,
+"sections": [
+{
+"k": "txt_train-haramain",
+"label": "Textes et photos de la page",
+"fields": [
+{
+"k": "t54176ff0",
+"label": "Grand titre"
+},
+{
+"k": "t099b6341",
+"label": "Texte"
+},
+{
+"k": "i5f5cc0f2",
+"label": "Photo",
+"type": "image"
+},
+{
+"k": "t4ceba78d",
+"label": "Titre"
+},
+{
+"k": "t3dd9b7f7",
+"label": "Intitulé"
+},
+{
+"k": "tdf71e539",
+"label": "Valeur"
+},
+{
+"k": "tb5660d9f",
+"label": "Intitulé"
+},
+{
+"k": "t32de7892",
+"label": "Valeur"
+},
+{
+"k": "t932bae36",
+"label": "Intitulé"
+},
+{
+"k": "te6228754",
+"label": "Valeur"
+},
+{
+"k": "tac7dbba5",
+"label": "Intitulé"
+},
+{
+"k": "t2c4a2567",
+"label": "Valeur"
+},
+{
+"k": "tc1a8aa1a",
+"label": "Titre"
+},
+{
+"k": "te5e28011",
+"label": "Sous-titre"
+},
+{
+"k": "taa636299",
+"label": "Texte"
+},
+{
+"k": "tce3b3493",
+"label": "Sous-titre"
+},
+{
+"k": "te8f8ff40",
+"label": "Texte"
+},
+{
+"k": "t7007d530",
+"label": "Sous-titre"
+},
+{
+"k": "tf98d3203",
+"label": "Texte"
+},
+{
+"k": "tcb83660a",
+"label": "Sous-titre"
+},
+{
+"k": "t985a8570",
+"label": "Texte"
+},
+{
+"k": "t0d5c6b7d",
+"label": "Sous-titre"
+},
+{
+"k": "tfee1b696",
+"label": "Texte"
+},
+{
+"k": "t6721fee9",
+"label": "Titre"
+},
+{
+"k": "t35a6069d",
+"label": "Tableau, en-tête"
+},
+{
+"k": "t3b9f3207",
+"label": "Tableau, en-tête"
+},
+{
+"k": "t11fc2277",
+"label": "Tableau, en-tête"
+},
+{
+"k": "te00ec4b3",
+"label": "Tableau"
+},
+{
+"k": "t53cc7ccb",
+"label": "Tableau"
+},
+{
+"k": "t4e2ebca8",
+"label": "Tableau, en-tête"
+},
+{
+"k": "t2bd333c4",
+"label": "Tableau"
+},
+{
+"k": "t0d6a77e4",
+"label": "Tableau"
+},
+{
+"k": "tbbe72f03",
+"label": "Tableau, en-tête"
+},
+{
+"k": "t2aaa478b",
+"label": "Tableau"
+},
+{
+"k": "tc243e422",
+"label": "Tableau"
+},
+{
+"k": "t63c3a901",
+"label": "Titre"
+},
+{
+"k": "t6427a58b",
+"label": "Ligne de liste"
+},
+{
+"k": "t72d38984",
+"label": "Ligne de liste"
+},
+{
+"k": "t495c65b1",
+"label": "Ligne de liste"
+},
+{
+"k": "t45326e81",
+"label": "Ligne de liste",
+"type": "textarea"
+},
+{
+"k": "tbe1f51b3",
+"label": "Sous-titre"
+}
+]
+}
+]
+},
+{
+"label": "Carte SIM",
+"page": true,
+"sections": [
+{
+"k": "txt_sim",
+"label": "Textes et photos de la page",
+"fields": [
+{
+"k": "t7aebfcde",
+"label": "Grand titre"
+},
+{
+"k": "ta265b3a2",
+"label": "Texte"
+},
+{
+"k": "i5562274b",
+"label": "Photo",
+"type": "image"
+},
+{
+"k": "t92fec171",
+"label": "Titre"
+},
+{
+"k": "td2343aaa",
+"label": "Ligne de liste"
+},
+{
+"k": "t658bd562",
+"label": "Ligne de liste"
+},
+{
+"k": "ted71c1b2",
+"label": "Ligne de liste"
+},
+{
+"k": "ta8bf6903",
+"label": "Titre"
+},
+{
+"k": "t57382d98",
+"label": "Sous-titre"
+},
+{
+"k": "tb88891e9",
+"label": "Texte"
+},
+{
+"k": "td3fd38bc",
+"label": "Sous-titre"
+},
+{
+"k": "t44fe607b",
+"label": "Texte"
+},
+{
+"k": "t3e075229",
+"label": "Sous-titre"
+},
+{
+"k": "t4b884b29",
+"label": "Texte"
+},
+{
+"k": "t46075f7c",
+"label": "Titre"
+},
+{
+"k": "t1d9629a0",
+"label": "Tableau, en-tête"
+},
+{
+"k": "t1176a9f4",
+"label": "Tableau, en-tête"
+},
+{
+"k": "t09d4a392",
+"label": "Tableau"
+},
+{
+"k": "t10856e43",
+"label": "Tableau"
+},
+{
+"k": "t29fd92b1",
+"label": "Tableau"
+},
+{
+"k": "t9c9d3fdb",
+"label": "Tableau"
+},
+{
+"k": "t46610db8",
+"label": "Tableau"
+},
+{
+"k": "t0bdf7f3f",
+"label": "Tableau"
+},
+{
+"k": "tbe1f51b3",
+"label": "Sous-titre"
+}
+]
+}
+]
+},
+{
+"label": "Guide de l'Omra",
+"page": true,
+"sections": [
+{
+"k": "txt_guide-omra",
+"label": "Textes et photos de la page",
+"fields": [
+{
+"k": "t034de066",
+"label": "Grand titre"
+},
+{
+"k": "t4b95ce51",
+"label": "Texte",
+"type": "textarea"
+},
+{
+"k": "i4442bff9",
+"label": "Photo",
+"type": "image"
+},
+{
+"k": "t4a5581da",
+"label": "Titre"
+},
+{
+"k": "te16d7631",
+"label": "Texte"
+},
+{
+"k": "t6ff57057",
+"label": "Sous-titre"
+},
+{
+"k": "ta68a166a",
+"label": "Texte",
+"type": "textarea"
+},
+{
+"k": "t56089dc9",
+"label": "Sous-titre"
+},
+{
+"k": "t98cd684c",
+"label": "Texte",
+"type": "textarea"
+},
+{
+"k": "tffcc9545",
+"label": "Sous-titre"
+},
+{
+"k": "ta07eb926",
+"label": "Texte",
+"type": "textarea"
+},
+{
+"k": "t5ce66400",
+"label": "Sous-titre"
+},
+{
+"k": "t5b1a8daf",
+"label": "Texte",
+"type": "textarea"
+},
+{
+"k": "tcc87a33f",
+"label": "Titre"
+},
+{
+"k": "t8b332f1d",
+"label": "Tableau, en-tête"
+},
+{
+"k": "td0da88d3",
+"label": "Tableau, en-tête"
+},
+{
+"k": "t027ee635",
+"label": "Tableau, en-tête"
+},
+{
+"k": "t30167ec8",
+"label": "Tableau"
+},
+{
+"k": "t3bfe2465",
+"label": "Tableau"
+},
+{
+"k": "t251db124",
+"label": "Tableau, en-tête"
+},
+{
+"k": "t89350138",
+"label": "Tableau"
+},
+{
+"k": "t2ddbb716",
+"label": "Tableau"
+},
+{
+"k": "t5bdd8b8a",
+"label": "Tableau, en-tête"
+},
+{
+"k": "tef0290e5",
+"label": "Tableau"
+},
+{
+"k": "t6a124388",
+"label": "Tableau"
+},
+{
+"k": "tbbe72f03",
+"label": "Tableau, en-tête"
+},
+{
+"k": "t30cc054a",
+"label": "Tableau"
+},
+{
+"k": "t74718b5a",
+"label": "Tableau"
+},
+{
+"k": "t99327ae2",
+"label": "Titre"
+},
+{
+"k": "tde57a5ba",
+"label": "Sous-titre"
+},
+{
+"k": "tc1ab0579",
+"label": "Ligne de liste"
+},
+{
+"k": "t43ae6c5a",
+"label": "Ligne de liste"
+},
+{
+"k": "t7fd88795",
+"label": "Ligne de liste"
+},
+{
+"k": "t06b4e6ff",
+"label": "Ligne de liste"
+},
+{
+"k": "t04ab404a",
+"label": "Ligne de liste"
+},
+{
+"k": "ta5f4b40a",
+"label": "Sous-titre"
+},
+{
+"k": "tf3982412",
+"label": "Ligne de liste"
+},
+{
+"k": "tdf77c78d",
+"label": "Ligne de liste"
+},
+{
+"k": "t4617ea26",
+"label": "Ligne de liste"
+},
+{
+"k": "te0e92b94",
+"label": "Ligne de liste"
+},
+{
+"k": "t2daa9640",
+"label": "Ligne de liste"
+},
+{
+"k": "t5a83be6a",
+"label": "Titre"
+},
+{
+"k": "td422b7fa",
+"label": "Ligne de liste"
+},
+{
+"k": "t46b16440",
+"label": "Ligne de liste"
+},
+{
+"k": "t6379cc12",
+"label": "Ligne de liste",
+"type": "textarea"
+},
+{
+"k": "t49abc4ca",
+"label": "Ligne de liste"
+},
+{
+"k": "tca7b525d",
+"label": "Ligne de liste"
+},
+{
+"k": "t1bbffc42",
+"label": "Ligne de liste"
+},
+{
+"k": "td1ed4a67",
+"label": "Titre"
+},
+{
+"k": "t9a3a5e9b",
+"label": "Étape"
+},
+{
+"k": "t701a6e68",
+"label": "Sous-titre"
+},
+{
+"k": "t7ed96dd3",
+"label": "Texte"
+},
+{
+"k": "t51099f0e",
+"label": "Étape"
+},
+{
+"k": "t54a56cd3",
+"label": "Texte"
+},
+{
+"k": "t458a2a33",
+"label": "Étape"
+},
+{
+"k": "t7b447b8b",
+"label": "Texte"
+},
+{
+"k": "t78235142",
+"label": "Étape"
+},
+{
+"k": "t57b71823",
+"label": "Sous-titre"
+},
+{
+"k": "t0a2b595f",
+"label": "Texte"
+},
+{
+"k": "t6b3e6c66",
+"label": "Titre"
+},
+{
+"k": "t5e03e7ab",
+"label": "Ligne de liste"
+},
+{
+"k": "ta8687848",
+"label": "Ligne de liste"
+},
+{
+"k": "t71f66455",
+"label": "Ligne de liste"
+},
+{
+"k": "t8017fbd5",
+"label": "Ligne de liste"
+},
+{
+"k": "t658ea395",
+"label": "Ligne de liste"
+},
+{
+"k": "teda9f99a",
+"label": "Titre"
+}
+]
+}
+]
+},
+{
+"label": "L'agence",
+"page": true,
+"sections": [
+{
+"k": "txt_agence",
+"label": "Textes et photos de la page",
+"fields": [
+{
+"k": "t001607d8",
+"label": "Grand titre"
+},
+{
+"k": "tf9a0bf36",
+"label": "Texte",
+"type": "textarea"
+},
+{
+"k": "i4442bff9",
+"label": "Photo",
+"type": "image"
+},
+{
+"k": "t7d46430d",
+"label": "Titre"
+},
+{
+"k": "icff4cb09",
+"label": "Photo",
+"type": "image"
+},
+{
+"k": "t23a7c886",
+"label": "Sous-titre"
+},
+{
+"k": "t59bb758c",
+"label": "Texte"
+},
+{
+"k": "ifc0a9e61",
+"label": "Photo",
+"type": "image"
+},
+{
+"k": "t5d8db4b9",
+"label": "Sous-titre"
+},
+{
+"k": "tdb69ee7e",
+"label": "Texte"
+},
+{
+"k": "i8173c11e",
+"label": "Photo",
+"type": "image"
+},
+{
+"k": "t0cefb6d1",
+"label": "Sous-titre"
+},
+{
+"k": "te13a62f7",
+"label": "Texte"
+},
+{
+"k": "ifef7065a",
+"label": "Photo",
+"type": "image"
+},
+{
+"k": "t3fa7b263",
+"label": "Sous-titre"
+},
+{
+"k": "tb55fc691",
+"label": "Texte"
+},
+{
+"k": "t193c3c6a",
+"label": "Titre"
+},
+{
+"k": "tb8880911",
+"label": "Sous-titre"
+},
+{
+"k": "t7fa9c7cc",
+"label": "Texte"
+},
+{
+"k": "tbe1f51b3",
+"label": "Sous-titre"
+},
+{
+"k": "tb66e99c6",
+"label": "Texte"
+},
+{
+"k": "t28113d98",
+"label": "Sous-titre"
+},
+{
+"k": "tcd429dff",
+"label": "Texte"
+},
+{
+"k": "t5a31423b",
+"label": "Sous-titre"
+},
+{
+"k": "t9e86fb78",
+"label": "Texte"
+},
+{
+"k": "tb0e27825",
+"label": "Titre"
+},
+{
+"k": "tdf5fe087",
+"label": "Texte",
+"type": "textarea"
+},
+{
+"k": "tbec5de31",
+"label": "Texte"
+},
+{
+"k": "t80a06484",
+"label": "Sous-titre"
+},
+{
+"k": "t08aeccca",
+"label": "Sous-titre"
+}
+]
+}
+]
+},
+{
+"label": "Contact",
+"page": true,
+"sections": [
+{
+"k": "txt_contact",
+"label": "Textes et photos de la page",
+"fields": [
+{
+"k": "t810c5680",
+"label": "Grand titre"
+},
+{
+"k": "t4ea53501",
+"label": "Texte"
+},
+{
+"k": "te7dfa5af",
+"label": "Titre"
+},
+{
+"k": "t80a06484",
+"label": "Sous-titre"
+},
+{
+"k": "t08aeccca",
+"label": "Sous-titre"
+},
+{
+"k": "t02cddc67",
+"label": "Intitulé"
+},
+{
+"k": "t1b505908",
+"label": "Intitulé"
+}
+]
+}
+]
+}
+]
+}
