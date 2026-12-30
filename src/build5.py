@@ -49,6 +49,7 @@ for k,v in PG.items():
     v=v.replace('<title>Fadia Tours</title>','<title>[[title]]</title><meta name="description" content="[[desc]]">'+('<base href="/">' if k=='404' else '<link rel="canonical" href="[[url]]"><meta property="og:type" content="website"><meta property="og:title" content="[[title]]"><meta property="og:description" content="[[desc]]"><meta property="og:url" content="[[url]]"><meta property="og:image" content="https://fadiatours.com/a/haram.webp">'))
     v=v.replace('</footer>',CRED).replace('<body>','<body data-n="{{c:tel_int}}">')
     v=v.replace('</button></form>','</button><small class="pv fu">نستعمل معلوماتك للرد على طلبك فقط.</small></form>') if k in NOM and 'gf' in v else v
+    v=re.sub(r'<(?:input|select)[^>]*data-l="(?:الاسم واللقب|الهاتف)"[^>]*>',lambda m:m[0] if 'required' in m[0] else m[0][:-1]+' required>',v)
     for a,b in CT:v=v.replace(a,b)
     i_=v.index('</header>');j_=v.rindex('</div></div>',0,i_);v=v[:j_]+'%%langs%%'+v[j_:]
     v=v.replace('<span>الجزائر العاصمة وبوفاريك</span>','<span>الجزائر العاصمة وبوفاريك</span>%%langs%%').replace('<div class="w"><a class="wmd"','<div class="w fl">%%langs%%</div><div class="w"><a class="wmd"')
