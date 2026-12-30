@@ -48,6 +48,7 @@ if (!$cp || substr($cp, -12) !== ($_SESSION['pv'] ?? '')) { $_SESSION = []; fail
 $pdo = db();
 $findSec = function (string $k) use ($S) { foreach ($S['pages'] as $p) foreach ($p['sections'] as $s) if ($s['k'] === $k) return $s; return null; };
 
+if (strpos($a, 'cx_') === 0) { require __DIR__ . '/compta.php'; }
 switch ($a) {
 case 'me': {
     // Copie de sauvegarde quotidienne (14 jours)
