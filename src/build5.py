@@ -50,6 +50,7 @@ for k,v in PG.items():
     v=v.replace('</footer>',CRED).replace('<body>','<body data-n="{{c:tel_int}}">')
     v=v.replace('</button></form>','</button><small class="pv fu">نستعمل معلوماتك للرد على طلبك فقط.</small></form>') if k in NOM and 'gf' in v else v
     for a,b in CT:v=v.replace(a,b)
+    i_=v.index('</header>');j_=v.rindex('</div></div>',0,i_);v=v[:j_]+'%%langs%%'+v[j_:]
     v=v.replace('<span>الجزائر العاصمة وبوفاريك</span>','<span>الجزائر العاصمة وبوفاريك</span>%%langs%%').replace('<div class="w"><a class="wmd"','<div class="w fl">%%langs%%</div><div class="w"><a class="wmd"')
     s=BeautifulSoup(v,'html.parser');L=[];seen={}
     if k in NOM:
