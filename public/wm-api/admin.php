@@ -92,6 +92,21 @@ case 'section_save': {
     json_out(['ok' => true]);
 }
 
+// ---------------------------------------------------------------- Traductions français / anglais
+case 'i18n': {
+    require __DIR__ . '/i18n.php'; require __DIR__ . '/render.php';
+    $all = TR_scan(R_load()); $rows = [];
+    foreach ($all as $k => $miss) $rows[] = ['ar' => (string)$k, 'fr' => TR_try((string)$k, 0) ?? '', 'en' => TR_try((string)$k, 1) ?? '', 'miss' => $miss];
+    json_out(['ok' => true, 'rows' => $rows]);
+}
+case 'i18n_save': {
+    $k = trim((string)($b['ar'] ?? '')); if ($k === '' || mb_strlen($k) > 5000) fail('Texte inconnu');
+    $t = kv_get('c:i18n', []) ?: []; if (!isset($t[$k]) && count($t) > 5000) fail('Trop de textes');
+    $t[$k] = [mb_substr(trim((string)($b['fr'] ?? '')), 0, 5000), mb_substr(trim((string)($b['en'] ?? '')), 0, 5000)];
+    if ($t[$k] === ['', '']) unset($t[$k]);
+    kv_set('c:i18n', $t); json_out(['ok' => true]);
+}
+
 // ---------------------------------------------------------------- Rubriques (listes)
 case 'items': { $c = (string)($_GET['c'] ?? ''); if (!isset($S['collections'][$c])) fail('Rubrique inconnue'); json_out(['ok' => true, 'items' => items($c, true)]); }
 case 'item_save': {

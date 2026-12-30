@@ -1,0 +1,58 @@
+/ {}|/ {}|/ {}
+فندق {}|Hôtel {}|{} Hotel
+أسعار فندق {}|Prix de l'hôtel {}|{} hotel prices
+إلى {} دج|Jusqu'à {} DA|Up to {} DZD
+حتى {}|Jusqu'à {}|Up to {}
+رحلة واحدة|1 départ|1 departure
+رحلتان|2 départs|2 departures
+ليلة واحدة|1 nuit|1 night
+ليلتان|2 nuits|2 nights
+{} متر من الحرم|{} mètres du Haram|{} metres from the Haram
+على بعد {} متر من الحرم|À {} mètres du Haram|{} metres from the Haram
+{} أشهر|{} mois|{} months
+الإقامة في مكة بفندق {}|Séjour à La Mecque à l'hôtel {}|Stay in Makkah at the {} hotel
+أداء العمرة، ثم الإقامة في فندق {}|Accomplissement de l'Omra, puis séjour à l'hôtel {}|Performing Umrah, then a stay at the {} hotel
+الإحرام من ذي الحليفة (أبيار علي)، أداء العمرة، ثم الإقامة في فندق {}|Ihram à Dhou al-Houlayfa (Abyar Ali), accomplissement de l'Omra, puis séjour à l'hôtel {}|Ihram at Dhul Hulayfah (Abyar Ali), performing Umrah, then a stay at the {} hotel
+السلام عليكم فاديا تورز، {}|Bonjour Fadia Tours, {}|Hello Fadia Tours, {}
+رحلة {} مكتملة، أبحث عن تاريخ آخر|le départ {} est complet, je cherche une autre date|the {} departure is full, I am looking for another date
+مكتمل|Complet|Full
+هذه الرحلة مكتملة|Ce départ est complet|This departure is full
+يمكننا أن نقترح عليك تاريخا قريبا بسعر مماثل.|Nous pouvons vous proposer une date proche à un prix similaire.|We can suggest a nearby date at a similar price.
+اسأل عن تاريخ آخر|Demander une autre date|Ask about another date
+البرنامج الجديد يصدر قريبا. اتصل بنا لتعرف المواعيد.|Le nouveau programme arrive bientôt. Contactez-nous pour connaître les dates.|The new programme is coming soon. Contact us for the dates.
+فندق المدينة|Hôtel à Médine|Hotel in Madinah
+أسئلة أخرى|Autres questions|Other questions
+أسئلة متكررة|Questions fréquentes|FAQ
+مكة|La Mecque|Makkah
+الجزائر|Alger|Algiers
+عمرة أوائل رمضان|Omra début Ramadan|Early Ramadan Umrah
+عمرة أواسط رمضان|Omra mi-Ramadan|Mid-Ramadan Umrah
+عمرة أواخر رمضان|Omra fin Ramadan|Late Ramadan Umrah
+عمرة رجب|Omra Rajab|Rajab Umrah
+عمرة الربيع|Omra de printemps|Spring Umrah
+عمرة الصيف|Omra d'été|Summer Umrah
+عمرة المولد النبوي|Omra du Mawlid|Mawlid Umrah
+عمرة الشتاء|Omra d'hiver|Winter Umrah
+رجب|Rajab|Rajab
+الربيع|Printemps|Spring
+الصيف|Été|Summer
+المولد النبوي|Mawlid|Mawlid
+الشتاء|Hiver|Winter
+شعبان {}|Chaabane {}|Shaaban {}
+أوائل رمضان {}|Début Ramadan {}|Early Ramadan {}
+أواسط رمضان {}|Mi-Ramadan {}|Mid-Ramadan {}
+أواخر رمضان {}|Fin Ramadan {}|Late Ramadan {}
+شوال {}|Chawwal {}|Shawwal {}
+رحلة مباشرة ذهابا وإيابا|Vol direct aller-retour|Direct return flight
+الخطوط الجوية السعودية|Saudia|Saudia
+طيران ناس|Flynas|Flynas
+الدار البيضاء|Casablanca|Casablanca
+تركيا|Turquie|Turkey
+تأشيرة تركيا|Visa pour la Turquie|Turkey visa
+تونس|Tunisie|Tunisia
+مصر|Égypte|Egypt
+الإمارات|Émirats arabes unis|United Arab Emirates
+دبي|Dubaï|Dubai
+اتصل بنا|Contact|Contact us
+15 سعيد حمدين، بئر مراد رايس|15 Saïd Hamdine, Bir Mourad Raïs|15 Said Hamdine, Bir Mourad Rais
+30 000 يورو على الأقل|30 000 euros au minimum|At least 30,000 euros

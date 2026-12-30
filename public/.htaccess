@@ -2,6 +2,7 @@ DirectoryIndex index.html
 Options -Indexes
 ErrorDocument 404 /wm-api/page.php?p=404
 AddType image/webp .webp
+AddType image/svg+xml .svg
 AddType font/woff2 .woff2
 RewriteEngine On
 RewriteRule ^\.well-known/ - [L]
@@ -12,6 +13,9 @@ RewriteRule ^ https://fadiatours.com%{REQUEST_URI} [L,R=301]
 RewriteCond %{HTTP_HOST} ^www\. [NC]
 RewriteRule ^ https://fadiatours.com%{REQUEST_URI} [L,R=301]
 RewriteRule ^(corporate|premium|v1|v2)(/|$) / [L,R=302]
+RewriteRule ^(fr|en)$ /$1/ [L,R=301]
+RewriteRule ^(fr|en)/(index\.html)?$ wm-api/page.php?l=$1&p=index [L]
+RewriteRule ^(fr|en)/([a-z0-9-]+)(\.html)?$ wm-api/page.php?l=$1&p=$2 [L]
 RewriteRule ^sitemap\.xml$ wm-api/page.php?p=_sitemap [L]
 RewriteRule ^(index\.html)?$ wm-api/page.php?p=index [L]
 RewriteCond %{REQUEST_FILENAME} !-f
@@ -28,7 +32,7 @@ Header always set Content-Security-Policy "default-src 'self'; img-src 'self' da
 Header set Cache-Control "no-cache, must-revalidate"
 Header set X-Accel-Expires "0"
 </FilesMatch>
-<FilesMatch "\.(webp|png|woff2|css|js)$">
+<FilesMatch "\.(webp|png|svg|woff2|css|js)$">
 Header set Cache-Control "public, max-age=2592000"
 </FilesMatch>
 </IfModule>

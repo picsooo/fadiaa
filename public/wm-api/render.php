@@ -59,7 +59,7 @@ function R_hotel(string $v, array &$D): array {
 
 /** Texte saisi -> HTML : échappement, [texte](lien), jetons {prix_min}… */
 function R_txt($s, array $D): string {
-    $h = nl2br(e($s), false);
+    $h = nl2br(e(TR((string)$s)), false);
     $h = preg_replace_callback('~\[([^\]]{1,120})\]\(((?:https?://|tel:|mailto:)[^)\s]{1,300}|[a-z0-9-]+\.html(?:[?#][^)\s]*)?)\)~u', fn($m) => '<a href="' . $m[2] . '">' . $m[1] . '</a>', $h);
     $T = $D['tarifs'];
     return strtr($h, ['{prix_min}' => $D['min'] ? money($D['min']) : '', '{nb}' => (string)count($D['rihlat']), '{repas}' => money($T['repas'] ?? 0), '{enfant_lit}' => money($T['enfant_lit'] ?? 0), '{enfant_sans_lit}' => money($T['enfant_sans_lit'] ?? 0), '{bebe}' => money($T['bebe'] ?? 0)]);
@@ -219,7 +219,7 @@ function R_page(string $p, array $D): ?string {
         if ($main === null) return null;
     }
     $html = (string)file_get_contents($tpl);
-    $html = preg_replace_callback('/%%([a-z_]+)%%/', function ($m) use ($D, $main) { if ($m[1] === 'main') return (string)$main; $f = 'Z_' . $m[1]; return function_exists($f) ? $f($D) : ''; }, $html);
+    $html = preg_replace_callback('/%%([a-z_]+)%%/', function ($m) use ($D, $main) { if ($m[1] === 'langs') return '%%langs%%'; if ($m[1] === 'main') return (string)$main; $f = 'Z_' . $m[1]; return function_exists($f) ? $f($D) : ''; }, $html);
     $def = []; foreach (wm_texts()[$p] ?? [] as $f) $def[$f['k']] = $f['v'];
     $cur = ($D['txt'][$p] ?? []) + $def; $C = $D['contact'];
     $html = preg_replace_callback('/\{\{([tic]):([a-z0-9_]+)\}\}/', function ($m) use ($cur, $def, $C, $D) {
@@ -228,14 +228,17 @@ function R_page(string $p, array $D): ?string {
         if (substr($m[2], -4) === '_int') { $d = preg_replace('/\D/', '', $C[substr($m[2], 0, -4)] ?? ''); return $d === '' ? '' : ($d[0] === '0' ? '213' . substr($d, 1) : $d); }
         return e($C[$m[2]] ?? '');
     }, $html);
+    $html = TR_html(str_replace('%%langs%%', TR_switch($p), $html)); $L = $GLOBALS['LG'];
     // Titre et description Google repris du titre de la page
     $tx = fn($x) => trim(preg_replace('/\s+/u', ' ', html_entity_decode(strip_tags($x), ENT_QUOTES, 'UTF-8')));
-    $t = preg_match('~<h1>(.*?)</h1>~s', $html, $m) ? $tx($m[1]) : 'فاديا تورز'; $ds = preg_match('~</h1>\s*<p>(.*?)</p>~s', $html, $m) ? $tx($m[1]) : $t;
-    $T = $p === 'index' ? "فاديا تورز | $t" : ($t === 'فاديا تورز' ? $t : "$t | فاديا تورز");
-    return strtr($html, ['[[title]]' => e($T), '[[desc]]' => e($ds), '[[url]]' => 'https://fadiatours.com/' . ($p === 'index' ? '' : "$p.html")]);
+    $N = $L === 'ar' ? 'فاديا تورز' : 'Fadia Tours';
+    $t = preg_match('~<h1>(.*?)</h1>~s', $html, $m) ? $tx($m[1]) : $N; $ds = preg_match('~</h1>\s*<p>(.*?)</p>~s', $html, $m) ? $tx($m[1]) : $t;
+    $T = $p === 'index' ? "$N | $t" : ($t === $N ? $t : "$t | $N");
+    $u = 'https://fadiatours.com'; $alt = ''; if ($p !== '404') { foreach (['ar', 'fr', 'en'] as $l) $alt .= "<link rel=\"alternate\" hreflang=\"$l\" href=\"$u" . TR_url($l, $p) . '">'; $alt .= "<link rel=\"alternate\" hreflang=\"x-default\" href=\"$u" . TR_url('ar', $p) . '">'; }
+    return strtr(str_replace('</head>', "$alt</head>", $html), ['[[title]]' => e($T), '[[desc]]' => e($ds), '[[url]]' => $u . TR_url($L, $p)]);
 }
 function R_sitemap(array $D): string {
     $L = []; foreach (glob(__DIR__ . '/tpl/*.html') as $f) { $b = basename($f, '.html'); if ($b[0] !== '_' && $b !== '404') $L[] = $b === 'index' ? '' : "$b.html"; }
     foreach (array_merge($D['rihlat'], $D['visas']) as $o) $L[] = $o['id'] . '.html';
-    return '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' . implode('', array_map(fn($u) => "<url><loc>https://fadiatours.com/$u</loc></url>", $L)) . '</urlset>';
+    return '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' . implode('', array_map(fn($u) => "<url><loc>https://fadiatours.com/$u</loc></url><url><loc>https://fadiatours.com/fr/$u</loc></url><url><loc>https://fadiatours.com/en/$u</loc></url>", $L)) . '</urlset>';
 }

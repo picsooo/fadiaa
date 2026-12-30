@@ -1,0 +1,357 @@
+433|Prix économique|Budget price
+434|par personne en chambre quintuple|per person in a quintuple room
+435|Détails et réservation|Details and booking
+436|Réservation d'hôtels à La Mecque et à Médine|Hotel booking in Makkah and Madinah
+437|Votre hôtel seul, ou avec le visa et le billet.|Your hotel only, or with the visa and the ticket.
+438|Comment choisir votre hôtel ?|How do you choose your hotel?
+439|Distance|Distance
+440|Demandez le temps de marche réel jusqu'au Haram|Ask about the actual walk to the Haram
+441|Le nombre de lits, pas seulement les étoiles|The number of beds, not just the stars
+442|Repas|Meals
+443|Petit-déjeuner seul, ou petit-déjeuner et dîner|Breakfast only, or breakfast and dinner
+444|Les prix sont plus élevés pendant le Ramadan|Prices are higher during Ramadan
+445|À La Mecque|In Makkah
+446|Les quartiers d'Ajyad, d'Ibrahim Al Khalil et de Misfalah sont parmi les plus proches du Haram. Les dix dernières nuits se remplissent tôt : il faut réserver à l'avance.|The Ajyad, Ibrahim Al Khalil and Misfalah districts are among the closest to the Haram. Rooms for the last ten nights fill up early, so book in advance.
+447|À Médine|In Madinah
+448|La zone centrale autour de la mosquée du Prophète permet d'aller prier à pied. Dites-nous si vous préférez être près de la porte des femmes ou du Baqi.|The central area around the Prophet's Mosque lets you walk to prayers. Tell us if you prefer to be near the women's gate or Al Baqi.
+449|Bon à savoir|Good to know
+450|L'entrée dans la chambre se fait en général l'après-midi, et la sortie avant midi|Check-in is usually in the afternoon and check-out before noon
+451|Signalez une personne âgée pour demander une chambre près de l'ascenseur|Mention any elderly traveller so we can ask for a room near the lift
+452|Demandez une confirmation écrite : elle est utile pour le dossier de visa|Ask for a written confirmation: it is useful for the visa file
+454|Je souhaite réserver un hôtel|I would like to book a hotel
+455|Ville|City
+456|La Mecque et Médine|Makkah and Madinah
+457|Date d'arrivée|Check-in date
+458|Nombre de nuits|Number of nights
+459|Nombre de personnes|Number of people
+460|Services de l'agence|Agency services
+461|Tout ce qu'il faut pour votre voyage au même endroit, avec ou sans l'Omra.|Everything your trip needs in one place, with or without Umrah.
+462|Choisissez un service|Choose a service
+463|Une demande pour plusieurs services|One request for several services
+464|Écrivez ce dont vous avez besoin, nous répondons avec une seule offre.|Tell us what you need and we will reply with a single quote.
+466|J'ai besoin de plusieurs services|I need more than one service
+467|Destination|Destination
+468|Date de voyage|Travel date
+469|Services demandés : billet, hôtel, visa…|Services needed: ticket, hotel, visa…
+470|Arrivez avec un téléphone prêt : appels et internet pendant tout le voyage.|Arrive with your phone ready: calls and internet throughout the trip.
+471|Pourquoi avant le départ ?|Why before you travel?
+472|Vous évitez les files d'attente à l'aéroport après un long vol|You avoid airport queues after a long flight
+473|Vous rassurez votre famille dès l'arrivée|You can reassure your family as soon as you arrive
+474|Vous utilisez les cartes et l'application Nusuk dès le premier jour|You can use maps and the Nusuk app from day one
+475|Vérifiez votre téléphone|Check your phone
+476|Téléphone débloqué|Unlocked phone
+477|Essayez la carte SIM d'un autre opérateur. Si elle marche, votre téléphone convient.|Try a SIM card from another operator. If it works, your phone is suitable.
+478|Un emplacement pour la carte|A slot for the card
+479|La plupart des téléphones acceptent deux cartes : vous gardez votre numéro algérien.|Most phones take two SIM cards, so you keep your Algerian number.
+480|Désactivez l'itinérance|Turn off roaming
+481|Coupez les données en itinérance sur la carte algérienne pour éviter les frais.|Turn off data roaming on your Algerian SIM to avoid charges.
+482|De combien d'internet ai-je besoin ?|How much data do I need?
+483|Utilisation|Usage
+484|Volume approximatif par jour|Approximate volume per day
+485|Messages et photos sur WhatsApp|WhatsApp messages and photos
+486|Moins de 200 Mo|Less than 200 MB
+487|Cartes, navigation et appels audio|Maps, browsing and voice calls
+488|De 300 à 500 Mo|300 to 500 MB
+489|Appels vidéo tous les jours|Daily video calls
+490|1 Go ou plus|1 GB or more
+492|Je souhaite une carte SIM internationale|I would like an international SIM card
+493|Arabie saoudite|Saudi Arabia
+494|Europe|Europe
+495|Autre destination|Another destination
+496|Durée du séjour en jours|Length of stay in days
+497|Nombre de cartes|Number of cards
+498|Train rapide Haramain|Haramain high-speed train
+499|Entre La Mecque et Médine en passant par Djeddah, en 2 h 30 environ.|Between Makkah and Madinah via Jeddah, in about two and a half hours.
+500|Le train en bref|The train in brief
+501|Ligne|Line
+502|La Mecque, Djeddah, Médine|Makkah, Jeddah, Madinah
+503|Environ 450 km|About 450 km
+504|Vitesse maximale|Top speed
+505|300 km/h|300 km/h
+506|Classes|Classes
+507|Économique et affaires|Economy and business
+508|Les gares|Stations
+509|Gare de Rusayfah ; il faut une voiture ou un bus pour rejoindre le Haram.|Rusayfah station; you need a car or bus to reach the Haram.
+510|Djeddah, Al Sulaymaniyah|Jeddah, Al Sulaymaniyah
+511|Au centre de Djeddah.|In central Jeddah.
+512|Aéroport King Abdulaziz|King Abdulaziz Airport
+513|Dans l'aéroport de Djeddah, terminal 1.|Inside Jeddah airport, Terminal 1.
+514|King Abdullah Economic City|King Abdullah Economic City
+515|À Rabigh.|In Rabigh.
+516|Il faut une voiture ou un bus pour rejoindre la mosquée du Prophète.|You need a car or bus to reach the Prophet's Mosque.
+517|Train ou bus ?|Train or bus?
+518|Train|Train
+519|Bus|Bus
+520|La Mecque à Médine|Makkah to Madinah
+521|Environ 2 h 30|About two and a half hours
+522|5 à 6 heures|5 to 6 hours
+523|Confort|Comfort
+524|Siège numéroté et place pour les bagages|Numbered seat and luggage space
+525|D'hôtel à hôtel|Hotel to hotel
+526|Personnes âgées et familles|Elderly people and families
+527|Groupes|Groups
+528|Le jour du voyage|On the day
+529|Prenez le passeport utilisé pour la réservation|Bring the passport used for the booking
+530|Arrivez à la gare une heure avant le départ|Arrive at the station one hour before departure
+531|Réservez tôt pendant le Ramadan, les places partent vite|Book early for Ramadan, as seats sell out
+532|De Médine à La Mecque pour l'Omra : mettez l'ihram avant de monter dans le train et demandez au guide où formuler l'intention|From Madinah to Makkah for Umrah: put on ihram before boarding and ask the guide where to make the intention
+534|Je souhaite réserver le train Haramain|I would like to book the Haramain train
+535|Djeddah|Jeddah
+536|Aéroport de Djeddah|Jeddah airport
+537|Classe|Class
+538|Économique|Economy
+539|Affaires|Business
+540|Nombre de voyageurs|Number of travellers
+541|Visas électroniques pour cinq destinations, et dossiers pour la France, l'Espagne et l'Italie.|E-visas for five destinations, and visa files for France, Spain and Italy.
+542|Choisissez votre destination|Choose your destination
+543|Avant de commencer|Before you start
+544|Préparez ces documents|Prepare these documents
+545|Une photo nette de la page du passeport, sans reflet|A clear photo of the passport page, without glare
+546|Une photo d'identité récente sur fond blanc|A recent ID photo on a white background
+547|Vos dates de voyage approximatives|Your approximate travel dates
+548|Des copies de vos anciens visas|Copies of your previous visas
+549|Les erreurs qui retardent une demande|Mistakes that delay an application
+550|Un passeport qui expire bientôt|A passport that expires soon
+551|Un nom écrit autrement que sur le passeport|A name spelled differently from the passport
+552|Acheter un billet avant d'avoir le visa|Buying a ticket before the visa is issued
+553|Déposer la demande au dernier moment|Applying at the last minute
+554|Comment nous travaillons|How we work
+555|Envoyez la photo de votre passeport|Send a photo of your passport
+556|Par WhatsApp, avec la date du voyage et le nombre de voyageurs.|Via WhatsApp, with the travel date and the number of travellers.
+557|Nous vérifions votre dossier|We check your file
+558|Nous confirmons les conditions selon votre cas et vous donnons le prix et le délai.|We confirm the conditions for your case and give you the price and processing time.
+559|Nous déposons la demande|We submit the application
+560|Nous remplissons la demande et la déposons sur la plateforme officielle du pays. Pour l'Europe, vous déposez vous-même le dossier le jour du rendez-vous.|We fill in the application and submit it on the country's official platform. For Europe, you submit the file yourself on the day of your appointment.
+561|Vous recevez le visa|You receive the visa
+562|Un fichier électronique à imprimer et à garder avec le passeport.|An electronic file to print and keep with your passport.
+564|Bonjour Fadia Tours, je souhaite me renseigner sur un visa|Hello Fadia Tours, I would like to ask about a visa
+565|Renseignez-vous sur votre visa|Ask about your visa
+566|Une Omra au calme avant le Ramadan, au prix le plus bas du programme.|A quiet Umrah before Ramadan, at the lowest price in the programme.
+567|Billet Air Algérie depuis l'aéroport d'Alger|Air Algérie ticket from Algiers airport
+570|Ouvert à la réservation|Open for booking
+571|Informations sur le voyage|Trip information
+572|Vol|Flight
+573|Air Algérie|Air Algérie
+574|Arrivée / retour|Arrival / return
+575|Emplacement|Location
+576|Rue Ajyad Al Sad, à 700 mètres du Haram|Ajyad Al Sad Street, 700 metres from the Haram
+577|Prix selon la chambre|Prices by room
+578|Combien paie une famille ?|How much does a family pay?
+579|Un couple en chambre double|A couple in a double room
+581|Un couple avec un enfant avec lit, chambre triple|A couple with one child with a bed, triple room
+583|Un couple avec un enfant avec lit et un bébé, chambre triple|A couple with one child with a bed and an infant, triple room
+585|Quatre adultes en chambre quadruple, avec repas|Four adults in a quadruple room, with meals
+587|Exemples calculés avec les prix de ce programme.|Examples calculated from this programme's prices.
+588|Le parcours|Itinerary
+589|Alger puis Médine|Algiers then Madinah
+590|Arrivée directe à Médine.|Direct arrival in Madinah.
+591|Prière à la mosquée du Prophète et visites des lieux historiques.|Prayer in the Prophet's Mosque and visits to the historic sites.
+593|De l'aéroport de Djeddah à Alger.|From Jeddah airport to Algiers.
+594|Répartition des nuits entre La Mecque et Médine, et hôtel de Médine : demandez à l'agence avant de réserver.|Split of nights between Makkah and Madinah, and the Madinah hotel: ask the agency before booking.
+595|Le programme comprend|The programme includes
+596|Tout savoir sur le visa Omra|Full details about the Umrah visa
+597|Autres départs|Other departures
+598|Prix par adulte|Price per adult
+599|Enfants avec lit|Children with a bed
+600|Enfants sans lit|Children without a bed
+601|Bébés|Infants
+602|Repas, nombre de personnes|Meals, number of people
+603|Nom|Name
+604|Total estimatif|Estimated total
+605|Réserver par WhatsApp|Book via WhatsApp
+606|Vérifiez les places disponibles et le total final avec l'agence. Vos informations servent uniquement à répondre à votre demande.|Check seat availability and the final total with the agency. Your details are only used to answer your request.
+607|Accueillez le Ramadan entre Médine et La Mecque.|Welcome Ramadan between Madinah and Makkah.
+613|Mi-Ramadan, avec arrivée à Djeddah et retour de Médine.|Mid-Ramadan, arriving in Jeddah and returning from Madinah.
+615|Alger puis Djeddah|Algiers then Jeddah
+616|Mise en ihram dans l'avion avant le passage du miqat, puis arrivée à l'aéroport de Djeddah.|Ihram on the plane before passing the miqat, then arrival at Jeddah airport.
+618|De l'aéroport de Médine à Alger.|From Madinah airport to Algiers.
+619|Fin Ramadan, avec arrivée à Djeddah et retour de Médine.|Late Ramadan, arriving in Jeddah and returning from Madinah.
+625|Fin Ramadan, avec arrivée à Médine et retour de Djeddah.|Late Ramadan, arriving in Madinah and returning from Jeddah.
+627|Une Omra après le Ramadan, au même prix que Chaabane.|Umrah after Ramadan, at the same price as Shaaban.
+629|Séjour à 300 mètres du Haram : 3 nuits à Médine et 11 nuits à La Mecque.|Stay 300 metres from the Haram: 3 nights in Madinah and 11 nights in Makkah.
+630|Vol direct aller-retour|Direct return flight
+631|Hébergement à Médine et à La Mecque|Accommodation in Madinah and Makkah
+632|Encadrement religieux et médical|Religious and medical supervision
+633|Visites religieuses à La Mecque et à Médine|Religious visits in Makkah and Madinah
+634|Un cadeau pour chaque pèlerin|A gift for every pilgrim
+637|Vol direct|Direct flight
+639|Trois personnes en chambre triple|Three people in a triple room
+641|Quatre personnes en chambre quadruple|Four people in a quadruple room
+645|Fin Ramadan à 300 mètres du Haram : 3 nuits à Médine et 11 nuits à La Mecque.|Late Ramadan, 300 metres from the Haram: 3 nights in Madinah and 11 nights in Makkah.
+651|Fin Ramadan à prix économique : 3 nuits à Médine et 11 nuits à La Mecque.|Late Ramadan at a budget price: 3 nights in Madinah and 11 nights in Makkah.
+652|Suivi et accompagnement permanents|Ongoing support and assistance
+654|Deux personnes en chambre quintuple|Two people in a quintuple room
+656|Cinq personnes en chambre quintuple|Five people in a quintuple room
+658|Exemples calculés avec les prix de ce programme, prix de départ.|Examples calculated from this programme's prices, starting price.
+659|Départ d'Alger|Departure from Algiers
+661|Retour à Alger|Return to Algiers
+662|Avec le groupe.|With the group.
+663|Prix de départ|Starting price
+664|Visa électronique lié à votre passeport. Nous le proposons avec le voyage Omra ou seul.|An electronic visa linked to your passport. We offer it with the Umrah trip or on its own.
+665|Votre nom sur le visa et le billet doit être identique au passeport, lettre pour lettre|Your name on the visa and ticket must match the passport letter for letter
+666|Gardez le certificat de vaccination dans votre bagage à main|Keep the vaccination certificate in your hand luggage
+667|Faites le vaccin tôt : le vaccin conjugué est valable 5 ans, le polysaccharidique 3 ans|Get vaccinated early: the conjugate vaccine is valid for 5 years, the polysaccharide one for 3 years
+668|La visite de la Rawda se fait sur rendez-vous dans l'application Nusuk|Visiting the Rawdah requires an appointment in the Nusuk app
+669|Confirmez-le avec l'agence à la réservation, car le contenu du programme change d'un départ à l'autre.|Confirm this with the agency when booking, as the programme's contents vary between departures.
+670|Oui, chaque voyageur a son visa et son passeport, même un bébé.|Yes, every traveller needs their own visa and passport, even an infant.
+671|Oui, le visa Omra fait aussi partie des services que nous proposons seuls.|Yes, we also offer the Umrah visa as a separate service.
+673|Informations principales|Key information
+674|Type|Type
+675|Objet|Purpose
+676|Accomplir l'Omra et visiter Médine|Performing Umrah and visiting Madinah
+677|Vaccination|Vaccination
+678|Méningite ACYW|ACYW meningitis
+679|Date limite du vaccin|Vaccination deadline
+680|10 jours avant l'arrivée|10 days before arrival
+681|Comment traitons-nous votre demande ?|How do we process your application?
+682|Sur la plateforme saoudienne dédiée à l'Omra.|Through the Saudi platform dedicated to Umrah.
+683|À vérifier avant de partir|Check before you travel
+684|Le visa est-il inclus dans le prix du voyage ?|Is the visa included in the trip price?
+685|Un enfant a-t-il besoin d'un visa ?|Does a child need a visa?
+686|Peut-on demander le visa sans le voyage ?|Can I apply for the visa without the trip?
+687|La décision d'accorder le visa revient uniquement aux autorités du pays, et les conditions peuvent changer. Nous vous confirmons la liste finale avant le dépôt du dossier.|The decision to grant a visa rests solely with the country's authorities, and conditions may change. We confirm the final list before submitting your file.
+688|Demandez votre visa|Apply for your visa
+689|Je souhaite un visa Omra|I would like an Umrah visa
+690|Nous répondons par WhatsApp ou par téléphone. Vos informations servent uniquement à répondre à votre demande.|We reply via WhatsApp or phone. Your details are only used to answer your request.
+691|Pour le tourisme, les visites familiales et les salons. Nous vérifions d'abord votre éligibilité selon votre passeport et votre résidence.|For tourism, family visits and exhibitions. We first check your eligibility based on your passport and residence.
+692|Passeport valable au moins 6 mois|Passport valid for at least 6 months
+693|Photo numérique récente sur fond blanc|Recent digital photo on a white background
+694|Copie d'un visa Schengen, britannique ou américain, ou d'une carte de résidence, si vous en avez|Copy of a Schengen, UK or US visa, or a residence card, if you have one
+695|Adresse du séjour en Arabie saoudite|Address of your stay in Saudi Arabia
+696|Les conditions pour les passeports algériens sont particulières : n'achetez pas de billet avant que nous confirmions votre éligibilité|Specific conditions apply to Algerian passport holders: do not buy a ticket before we confirm your eligibility
+697|Ce visa ne permet pas de travailler|This visa does not allow you to work
+698|Il ne permet pas d'accomplir le Hajj|It does not allow you to perform Hajj
+699|L'éligibilité dépend de la situation. Un visa Schengen, britannique ou américain en cours de validité, ou une résidence dans le Golfe, peut vous ouvrir cette voie. Envoyez votre passeport pour que nous vérifiions.|Eligibility depends on your situation. A valid Schengen, UK or US visa, or residence in a Gulf country, may open this route for you. Send us your passport so we can check.
+700|Le plus simple est le visa Omra avec l'un de nos programmes.|The simplest option is the Umrah visa with one of our programmes.
+702|Visa touristique pour l'Arabie saoudite|Saudi Arabia tourist visa
+703|Tourisme et visite|Tourism and visits
+704|Éligibilité|Eligibility
+705|Selon la nationalité et la résidence|Depending on nationality and residence
+706|6 mois au minimum|At least 6 months
+707|Sur la plateforme officielle saoudienne.|Through the official Saudi platform.
+708|Tous les Algériens peuvent-ils l'obtenir ?|Can every Algerian get it?
+709|Je veux partir pour l'Omra, quel visa choisir ?|I want to travel for Umrah, which visa should I choose?
+710|Je souhaite un visa touristique pour l'Arabie saoudite|I would like a tourist visa for Saudi Arabia
+711|Visa électronique ouvert aux Algériens, pour un séjour de 21 ou 120 jours.|An e-visa available to Algerians, for a stay of 21 or 120 days.
+712|Copie nette de la page du passeport|Clear copy of the passport page
+713|Photo numérique récente|Recent digital photo
+714|Adresse du séjour ou réservation d'hôtel en Arménie|Address of your stay or hotel booking in Armenia
+715|Dates du voyage|Travel dates
+716|Choisissez 120 jours si vous n'êtes pas sûr de la date de retour|Choose 120 days if you are not sure of your return date
+717|Imprimez le visa et gardez-le avec la réservation d'hôtel et le billet retour|Print the visa and carry it with your hotel booking and return ticket
+718|Vérifiez les conditions du pays de transit si votre vol n'est pas direct|Check the transit country's conditions if your flight is not direct
+719|La durée de séjour autorisée. Le visa de 120 jours est plus cher et vous laisse plus de souplesse.|The permitted length of stay. The 120-day visa costs more and gives you more flexibility.
+720|Le traitement prend en général 3 jours ouvrables, mais mieux vaut déposer la demande deux semaines avant le départ.|Processing usually takes 3 working days, but it is best to apply two weeks before travelling.
+722|Visa pour l'Arménie|Armenia visa
+723|21 jours ou 120 jours|21 days or 120 days
+724|Délai de traitement|Processing time
+725|3 jours ouvrables en général|Usually 3 working days
+726|Arrivée|Arrival
+727|Aéroport d'Erevan|Yerevan airport
+728|Monnaie|Currency
+729|Le dram|Dram
+730|Sur la plateforme officielle du ministère arménien des Affaires étrangères.|Through the official platform of the Armenian Ministry of Foreign Affairs.
+731|Quelle est la différence entre 21 et 120 jours ?|What is the difference between 21 and 120 days?
+732|Quand déposer la demande ?|When should I apply?
+733|Je souhaite un visa pour l'Arménie|I would like a visa for Armenia
+734|Visa touristique électronique sur la plateforme Hayya (catégorie A1).|Electronic tourist visa through the Hayya platform (category A1).
+735|Passeport valable au moins 3 mois à partir de la date d'arrivée|Passport valid for at least 3 months from the arrival date
+736|Réservation d'hôtel, ou hébergement chez la famille ou des amis|Hotel booking, or a stay with family or friends
+737|Billet aller-retour|Return ticket
+738|Photo d'identité récente|Recent ID photo
+739|La réservation d'hôtel doit couvrir toute la durée du séjour|The hotel booking must cover your whole stay
+740|Le visa est à entrée unique : il prend fin à la sortie|The visa is single entry: it ends when you leave
+741|Gardez une copie imprimée de la réservation et du billet|Carry a printed copy of the booking and the ticket
+742|Oui, nous pouvons réserver l'hôtel et le billet avec le visa.|Yes, we can book the hotel and the ticket along with the visa.
+743|L'hébergement est justifié par votre hôte au Qatar, sur la plateforme Hayya.|Your host in Qatar confirms the accommodation through the Hayya platform.
+745|Visa pour le Qatar|Qatar visa
+746|Électronique, Hayya A1|Electronic, Hayya A1
+747|Entrée|Entry
+748|Une seule|Single
+749|3 mois à partir de la date d'arrivée|3 months from the arrival date
+750|Hébergement|Accommodation
+751|Justificatif demandé|Proof required
+752|Sur la plateforme officielle Hayya.|Through the official Hayya platform.
+753|Vous occupez-vous de la réservation d'hôtel ?|Do you handle the hotel booking?
+754|Je loge chez ma famille, que me faut-il ?|I am staying with family, what do I need?
+755|Je souhaite un visa pour le Qatar|I would like a visa for Qatar
+756|Visa touristique électronique. Le type dépend de votre nationalité et de votre résidence.|Electronic tourist visa. The type depends on your nationality and residence.
+757|Photo d'identité sur fond blanc|ID photo on a white background
+758|Réservation d'hôtel à Oman|Hotel booking in Oman
+759|Copie d'un autre visa ou titre de séjour valide, si vous en avez|Copy of another valid visa or residence permit, if you have one
+760|Certaines catégories demandent un garant : nous vérifions la vôtre avant le dépôt|Some categories need a sponsor: we check yours before submitting
+761|N'achetez pas de billet non remboursable avant d'avoir le visa|Do not buy a non-refundable ticket before the visa is issued
+762|La durée est comptée à partir du jour d'entrée|The stay is counted from the day of entry
+763|Certaines nationalités font la demande directement, d'autres passent par un garant ou une agence. Nous vous indiquons la bonne voie.|Some nationalities apply directly, others go through a sponsor or an agency. We will tell you the right route.
+764|De novembre à mars, le temps est doux à Mascate et dans le désert. À Salalah, la saison verte est en été.|From November to March, the weather is mild in Muscat and the desert. In Salalah, the green season is in summer.
+766|Visa pour Oman|Oman visa
+767|10 jours ou 30 jours selon la catégorie|10 or 30 days depending on the category
+768|Réservation d'hôtel|Hotel booking
+769|Vérifiée avant le paiement|Checked before payment
+770|Sur la plateforme de la police royale d'Oman.|Through the Royal Oman Police platform.
+771|Puis-je faire la demande seul ?|Can I apply on my own?
+772|Quelle est la meilleure période pour partir ?|What is the best time to travel?
+773|Je souhaite un visa pour Oman|I would like a visa for Oman
+774|Attestation de travail récente|Recent employment certificate
+775|Fiches de paie des 3 derniers mois|Payslips for the last 3 months
+776|Attestation d'affiliation CNAS|CNAS affiliation certificate
+777|Titre de congé|Leave certificate
+778|Copie du registre de commerce|Copy of the trade register
+779|Attestation d'affiliation CASNOS|CASNOS affiliation certificate
+780|Extrait de rôle|Tax statement
+781|Relevé de compte commercial|Business bank statement
+782|Attestation de retraite|Pension certificate
+783|Relevés de pension des 3 derniers mois|Pension statements for the last 3 months
+784|Certificat de scolarité|School or university certificate
+785|Prise en charge par l'un des parents avec justificatif de revenus|Sponsorship by a parent with proof of income
+786|Acte de naissance|Birth certificate
+787|Autorisation parentale légalisée|Certified parental consent
+788|Copies des passeports des parents|Copies of both parents' passports
+789|France, Espagne et Italie : nous vérifions et préparons votre dossier avant le rendez-vous.|France, Spain and Italy: we check and organise your file before the appointment.
+790|Formulaire de demande de visa, rempli et signé|Visa application form, completed and signed
+791|Passeport avec au moins deux pages vierges, délivré depuis moins de 10 ans|Passport with at least two blank pages, issued less than 10 years ago
+792|Deux photos biométriques 3,5 × 4,5 cm sur fond clair|Two biometric photos, 3.5 × 4.5 cm, on a light background
+793|Assurance voyage couvrant tout l'espace Schengen|Travel insurance covering the whole Schengen area
+794|Réservation d'hôtel ou attestation d'accueil pour tout le séjour|Hotel booking or accommodation certificate for the whole stay
+795|Réservation de vol aller-retour|Return flight booking
+796|Relevés bancaires des 3 derniers mois|Bank statements for the last 3 months
+797|Fiche familiale|Family certificate
+798|Commencez deux à trois mois avant le voyage, car les rendez-vous peuvent tarder|Start two to three months before travelling, as appointments may take time
+799|Un document manquant ou une information contradictoire est l'une des causes de refus les plus courantes|A missing document or contradictory information is one of the most common reasons for refusal
+800|Ne présentez jamais un faux document : les conséquences durent des années|Never submit a forged document: the consequences last for years
+801|Ne payez pas un billet non remboursable avant la décision|Do not pay for a non-refundable ticket before the decision
+802|Non, et personne ne peut le faire. La décision revient au consulat. Notre rôle est de rendre votre dossier complet et cohérent.|No, and nobody can. The decision belongs to the consulate. Our role is to make your file complete and consistent.
+803|Dans le pays où vous passez le plus de temps. À durée égale, dans le premier pays où vous entrez.|In the country where you spend the most time. If the time is equal, in the first country you enter.
+804|Lisez le motif de refus écrit, puis envoyez-le-nous pour voir ce qui manque avant une nouvelle demande.|Read the written reason for refusal, then send it to us so we can see what is missing before a new application.
+806|Dossiers de visa Europe|European visa files
+807|Schengen, court séjour|Schengen, short stay
+808|Durée maximale|Maximum stay
+809|90 jours par période de 180 jours|90 days in any 180-day period
+810|Dépôt|Submission
+811|De 6 mois à 15 jours avant le départ|From 6 months to 15 days before travel
+812|Traitement|Processing
+813|15 jours, parfois jusqu'à 45|15 days, sometimes up to 45
+814|Assurance|Insurance
+815|30 000 euros au minimum|At least 30,000 euros
+816|Documents supplémentaires selon votre situation|Additional documents depending on your situation
+817|Salarié|Employee
+818|Commerçant ou chef d'entreprise|Trader or business owner
+819|Retraité|Retired
+820|Étudiant|Student
+821|Mineur|Minor
+822|Nous déterminons le bon pays|We identify the right country
+823|Le dossier se dépose auprès du pays où vous passez le plus de temps.|The file is submitted to the country where you spend the most time.
+824|Nous vérifions vos documents|We check your documents
+825|Nous vous donnons une liste selon votre situation et repérons ce qui manque.|We give you a list for your situation and spot what is missing.
+826|Nous préparons le dossier|We prepare the file
+827|Le formulaire, la réservation d'hôtel, le vol et l'assurance.|The form, hotel booking, flight and insurance.
+828|Vous déposez le dossier vous-même|You submit the file yourself
+829|Votre présence est obligatoire le jour du rendez-vous pour les empreintes.|You must attend the appointment in person for fingerprints.
+830|Je veux visiter la France et l'Espagne en un seul voyage, où déposer le dossier ?|I want to visit France and Spain in one trip, where do I apply?
+831|Que faire si ma demande est refusée ?|What should I do if my application is refused?
+832|Je souhaite un dossier de visa Europe|I would like help with a European visa file
+833|Pays|Country
+834|France|France
+835|Espagne|Spain
+836|Italie|Italy
+837|Votre situation|Your situation

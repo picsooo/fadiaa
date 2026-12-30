@@ -62,3 +62,16 @@ details{border-bottom:1px solid var(--l)}summary{padding:18px 0;font-weight:600;
 @media(max-width:700px){.mm .w{padding-bottom:96px}}
 .wmd{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:48px;font-size:16px;color:#9faaa6;white-space:nowrap}.wmd:before,.wmd:after{content:"";flex:1;height:1px;background:#ffffff24}.wmd strong{color:#fff;font-weight:600;font-size:19px;letter-spacing:-.01em;margin-left:3px}.wmd i{width:5px;height:5px;border-radius:50%;background:#1fa673}.wu{transition:color .2s}.wmd:hover .wu{color:#fff}.ft{padding-bottom:34px}
 @media(max-width:700px){.wmd{gap:11px;margin-top:36px;font-size:15px}.wmd strong{font-size:18px}.ft{padding-bottom:28px}}
+
+.lgs{display:flex;align-items:center;gap:6px}.lng{display:inline-flex;align-items:center;gap:8px;padding:4px 10px;border-radius:5px;font-size:15px;line-height:1.5;color:#d3dbd9;font-family:X,sans-serif}.lng img{width:24px;height:16px;border-radius:2px;box-shadow:0 0 0 1px #ffffff2e;flex:none}.lng span{margin:0!important}.lng:hover{color:#fff}.lng.on{background:#ffffff1f;color:#fff;font-weight:600}
+.top .w{align-items:center}.top .lgs{margin-block:-4px}
+.fl{display:flex;justify-content:center;margin-top:44px}.fl .lng{padding:8px 14px}.fl .lng img{width:30px;height:20px}.fl+.w .wmd{margin-top:26px}
+[dir=ltr] .hero:after{background:linear-gradient(to right,#101716 18%,#101716d9 42%,#10171600 72%)}
+[dir=ltr] h1{letter-spacing:-.02em}[dir=ltr] h2{letter-spacing:-.015em}[dir=ltr] body{line-height:1.6}[dir=ltr] h1,[dir=ltr] h2,[dir=ltr] h3{line-height:1.2}
+@media(max-width:700px){.top .w>.lgs{display:flex;width:100%;justify-content:space-between;margin:0;gap:4px}.top .w>.lgs .lng{padding:5px 9px}.top .w{gap:8px 20px}.fl .lng{padding:8px 10px}
+[dir=ltr] .hero:after{background:linear-gradient(#10171655,#101716dd)}}
+[dir=ltr] .vip>img{left:auto;right:0}
+@media(min-width:701px){[dir=ltr] .hero>img{left:42%;right:auto;transform:none!important;animation:none}[dir=ltr] .hero:after{background:linear-gradient(to right,#101716 42%,#101716b0 52%,#10171600 66%)}[dir=ltr] .hero h1{max-width:11em}[dir=ltr] .hero p{max-width:27em}}
+[dir=ltr] .pt tr.on{box-shadow:inset 4px 0 0 var(--g)}
+@media(max-width:700px){.li td[data-l]{text-align:end}}
+@media(max-width:700px){[dir=ltr] .mt th,[dir=ltr] .mt td{padding:11px 4px;font-size:13px}[dir=ltr] .mt th[scope]{white-space:normal}}

@@ -1,0 +1,366 @@
+0|Alger et Boufarik|Algiers and Boufarik
+2|Fadia Tours|Fadia Tours
+3|Menu|Menu
+4|Omra|Umrah
+5|Tous les départs et prix|All departures and prices
+6|Omra Chaabane|Shaaban Umrah
+7|Omra Ramadan|Ramadan Umrah
+8|Omra Chawwal|Shawwal Umrah
+9|Omra VIP sur demande|VIP Umrah on request
+10|Hôtels à La Mecque|Hotels in Makkah
+11|Guide du pèlerin|Pilgrim guide
+12|Visas|Visas
+13|Tous les visas|All visas
+14|Visa Omra|Umrah visa
+15|Arabie saoudite, tourisme|Saudi Arabia, tourist
+16|Arménie|Armenia
+17|Qatar|Qatar
+18|Oman|Oman
+19|France, Espagne, Italie|France, Spain, Italy
+20|Services|Services
+21|Tous les services|All services
+22|Billets d'avion|Flight tickets
+23|Réservation d'hôtels|Hotel booking
+24|Train Haramain|Haramain train
+25|Carte SIM internationale|International SIM card
+26|Hôtels|Hotels
+27|L'agence|About us
+28|Questions fréquentes|FAQ
+29|Contact|Contact us
+30|WhatsApp|WhatsApp
+31|Page introuvable|Page not found
+32|Le lien a peut-être changé, ou le programme est terminé.|The link may have changed, or the programme has ended.
+33|Départs Omra|Umrah departures
+34|Accueil|Home
+35|Agence de tourisme et de voyages|Travel and tourism agency
+36|15 Saïd Hamdine, Bir Mourad Raïs, Alger|15 Said Hamdine, Bir Mourad Rais, Algiers
+37|34 rue El Amir Abdelkader, Boufarik|34 El Amir Abdelkader Street, Boufarik
+38|Qui sommes-nous|Who we are
+39|Agence de voyages spécialisée dans l'Omra, avec un siège à Alger et un bureau à Boufarik.|A travel agency specialised in Umrah, with its head office in Algiers and a branch in Boufarik.
+40|Que proposons-nous ?|What do we offer?
+41|Chaabane, Ramadan et Chawwal, avec trois hôtels à La Mecque.|Shaaban, Ramadan and Shawwal, with three hotels in Makkah.
+42|Omra VIP|VIP Umrah
+43|La date et l'hôtel de votre choix.|The date and hotel of your choice.
+44|Cinq visas électroniques et les dossiers Europe.|Five e-visas and European visa files.
+45|En Algérie et à l'étranger.|Within Algeria and abroad.
+46|Comment réserver avec nous ?|How do you book with us?
+47|Choisissez votre départ|Choose your departure
+48|Comparez les dates, les hôtels et les prix sur le site.|Compare dates, hotels and prices on the website.
+49|Envoyez votre demande|Send your request
+50|Le bouton de réservation ouvre WhatsApp avec tous les détails.|The booking button opens WhatsApp with all the details.
+51|Nous confirmons la disponibilité|We confirm availability
+52|Nous vérifions avec vous les places et le prix final.|We check the seats and the final price with you.
+53|Remettez vos documents|Hand in your documents
+54|Au siège de Saïd Hamdine ou au bureau de Boufarik.|At our Said Hamdine head office or our Boufarik branch.
+55|Où nous trouver ?|Where can you find us?
+56|En Algérie, l'agence vous reçoit dans deux bureaux. En Arabie saoudite, un numéro mobile local reste joignable pendant le voyage.|In Algeria, the agency welcomes you in two offices. In Saudi Arabia, a local mobile number is available during your trip.
+57|Directeur général : Ammar Mesrana|General manager: Ammar Mesrana
+58|Siège, Alger|Head office, Algiers
+59|Bureau de Boufarik|Boufarik branch
+61|15 Saïd Hamdine, Bir Mourad Raïs|15 Said Hamdine, Bir Mourad Rais
+62|Itinéraire sur la carte|Directions on the map
+63|34 rue El Amir Abdelkader|34 El Amir Abdelkader Street
+64|Chercher sur la carte|Search on the map
+65|Emplacement de Fadia Tours, Saïd Hamdine, Alger|Location of Fadia Tours, Said Hamdine, Algiers
+66|Vols intérieurs et internationaux, compagnies régulières et low-cost.|Domestic and international flights, with full-service and low-cost airlines.
+67|Que réservons-nous pour vous ?|What can we book for you?
+68|En Algérie|Within Algeria
+69|Tous les aéroports nationaux|All domestic airports
+70|À l'étranger|Abroad
+71|Vols directs ou avec escale|Direct flights or with a stopover
+72|Compagnies|Airlines
+73|Régulières et low-cost|Full-service and low-cost
+74|Type de billet|Ticket type
+75|Aller simple ou aller-retour|One way or return
+76|Les informations dont nous avons besoin|The information we need
+77|Une photo de la page du passeport de chaque voyageur, pour que le nom corresponde au billet|A photo of each traveller's passport page, so that the name matches the ticket
+78|Les dates, et si vous pouvez avancer ou reculer d'un jour ou deux|Your dates, and whether you can move them by a day or two
+79|Le nombre d'adultes, d'enfants et de bébés|The number of adults, children and infants
+80|Le nombre de bagages en soute|The number of checked bags
+81|Avant de confirmer le billet|Before you confirm the ticket
+82|Demandez les conditions de modification et de remboursement|Ask about the change and refund conditions
+83|Vérifiez le poids des bagages : les billets économiques n'incluent pas toujours un bagage en soute|Check the baggage allowance: cheap tickets may not include a checked bag
+84|En cas d'escale, vérifiez si vous avez besoin d'un visa de transit|If there is a stopover, check whether you need a transit visa
+85|Assurez-vous que votre passeport est valable pour le pays de destination|Make sure your passport is valid for your destination country
+86|Quand réserver pour avoir un bon prix ?|When should I book to get a good price?
+87|Plus vous réservez tôt, plus le choix est large, surtout pour le Ramadan, l'été et les vacances scolaires.|The earlier you book, the wider the choice, especially for Ramadan, summer and school holidays.
+88|Peut-on changer le nom après l'émission du billet ?|Can the name be changed once the ticket is issued?
+89|La plupart des compagnies ne permettent pas de céder un billet à une autre personne. Vérifiez bien le nom avant de confirmer.|Most airlines do not allow a ticket to be transferred to another person. Check the name carefully before confirming.
+91|Je souhaite réserver un billet d'avion|I would like to book a flight ticket
+92|Nom et prénom|Full name
+93|Téléphone|Phone
+94|Type de voyage|Trip type
+95|Aller-retour|Return
+96|Aller simple|One way
+97|De|From
+98|Vers|To
+99|Date de départ|Departure date
+100|Date de retour|Return date
+101|Adultes|Adults
+102|Enfants et bébés|Children and infants
+103|Envoyer la demande par WhatsApp|Send the request via WhatsApp
+104|Vos informations servent uniquement à répondre à votre demande.|Your details are only used to answer your request.
+105|Deux bureaux en Algérie, un numéro en Arabie saoudite.|Two offices in Algeria, one number in Saudi Arabia.
+106|Venez nous voir ou appelez-nous|Visit us or call us
+107|Téléphone et WhatsApp|Phone and WhatsApp
+108|Mobile Arabie saoudite|Saudi Arabia mobile
+110|Demande depuis le site|Request from the website
+111|Sujet|Subject
+112|Omra|Umrah
+113|Visa|Visa
+114|Billet d'avion|Flight ticket
+115|Hôtel|Hotel
+116|Autre|Something else
+117|Bureau le plus proche|Nearest branch
+118|Alger, Saïd Hamdine|Algiers, Said Hamdine
+119|Boufarik|Boufarik
+120|Votre demande|Your request
+121|Oui, tous les prix sont par personne et varient selon la chambre : quintuple, quadruple, triple ou double.|Yes, all prices are per person and depend on the room: quintuple, quadruple, triple or double.
+122|C'est un total estimatif, calculé à partir des prix affichés. L'agence confirme le montant final et les places disponibles.|It is an estimated total, calculated from the prices shown. The agency confirms the final amount and the available seats.
+123|Choisissez votre départ, la chambre et le nombre de personnes, puis cliquez sur la réservation par WhatsApp. Vous pouvez aussi passer nous voir à Saïd Hamdine ou à Boufarik.|Choose your departure, the room and the number of people, then click on the WhatsApp booking button. You can also visit us in Said Hamdine or Boufarik.
+124|Pour les départs à l'hôtel Rawaat Al Shoumoukh : enfant avec lit, prix adulte moins {enfant_lit} ; enfant sans lit de moins de 12 ans, {enfant_sans_lit} ; bébé de moins de 2 ans, {bebe}.|For departures with the Rawaat Al Shoumoukh hotel: child with a bed, adult price minus {enfant_lit}; child under 12 without a bed, {enfant_sans_lit}; infant under 2, {bebe}.
+125|Les repas à La Mecque, petit-déjeuner et dîner, sont en option à {repas} pour les départs à l'hôtel Rawaat Al Shoumoukh.|Meals in Makkah, breakfast and dinner, are optional at {repas} for departures with the Rawaat Al Shoumoukh hotel.
+126|De l'aéroport d'Alger.|From Algiers airport.
+127|Selon la date : arrivée à Médine et retour de Djeddah, ou arrivée à Djeddah et retour de Médine. Le trajet est indiqué pour chaque départ.|Depending on the date: arrival in Madinah and return from Jeddah, or arrival in Jeddah and return from Madinah. The route is shown for each departure.
+128|Manazil Ajyad, à 300 mètres.|Manazil Ajyad, 300 metres away.
+129|Oui, avec le service [Omra VIP sur demande](omra-vip.html).|Yes, with our [VIP Umrah on request](omra-vip.html) service.
+130|Un passeport valable 6 mois après le retour, une photo sur fond blanc et le certificat de vaccination contre la méningite. Tous les détails sur la page [Visa Omra](visa-omra.html).|A passport valid for 6 months after your return, a photo on a white background and the meningitis vaccination certificate. Full details on the [Umrah visa](visa-omra.html) page.
+131|Au moins 10 jours avant l'arrivée en Arabie saoudite.|At least 10 days before arriving in Saudi Arabia.
+132|Non. La décision revient aux autorités du pays. Nous vérifions le dossier et le déposons complet.|No. The decision belongs to the country's authorities. We check your file and submit it complete.
+134|Vous n'avez pas trouvé votre réponse ?|Didn't find your answer?
+135|Bonjour Fadia Tours, j'ai une question :|Hello Fadia Tours, I have a question:
+136|Écrivez-nous sur WhatsApp|Message us on WhatsApp
+137|Prix et réservation|Prices and booking
+138|Le prix est-il par personne ?|Is the price per person?
+139|Le total affiché sur le site est-il définitif ?|Is the total shown on the website final?
+140|Comment réserver ?|How do I book?
+141|Enfants et repas|Children and meals
+142|Quel est le prix pour les enfants ?|What is the price for children?
+149|Les repas sont-ils inclus ?|Are meals included?
+153|Le voyage|The trip
+154|D'où partent les voyages ?|Where do the trips depart from?
+155|Où arrive-t-on et d'où repart-on ?|Where do we arrive and return from?
+156|Quel est l'hôtel le plus proche du Haram ?|Which hotel is closest to the Haram?
+157|Puis-je choisir une autre date et un autre hôtel ?|Can I choose another date and hotel?
+159|Documents et visas|Documents and visas
+160|Quels documents faut-il pour l'Omra ?|Which documents are needed for Umrah?
+162|Quand faire le vaccin ?|When should I get vaccinated?
+163|Garantissez-vous l'obtention du visa ?|Do you guarantee the visa?
+164|De la valise à la fin de l'Omra : ce qu'il faut savoir avant et pendant le voyage.|From packing to completing your Umrah: what you need to know before and during the trip.
+165|Les étapes de l'Omra, pas à pas|The steps of Umrah, one by one
+166|Le guide religieux répond aux questions de fiqh selon votre situation.|The religious guide answers questions of fiqh according to your situation.
+167|L'ihram|Ihram
+168|Se laver, porter la tenue d'ihram, puis formuler l'intention et la talbiya au miqat. La femme garde une tenue ordinaire et couvrante, sans niqab ni gants.|Wash, put on the ihram garments, then make the intention and recite the talbiyah at the miqat. Women wear ordinary modest clothing, without a niqab or gloves.
+169|Le tawaf|Tawaf
+170|Sept tours autour de la Kaaba en partant de la Pierre noire, la Kaaba à votre gauche, puis deux rak'as derrière la station d'Ibrahim si possible.|Seven circuits around the Kaaba starting from the Black Stone, with the Kaaba on your left, then two rak'ahs behind the Station of Ibrahim if possible.
+171|Le sa'i|Sa'i
+172|Sept trajets entre Safa et Marwa : on commence à Safa et on termine à Marwa.|Seven trips between Safa and Marwah: start at Safa and finish at Marwah.
+173|Raser ou raccourcir les cheveux|Shaving or trimming the hair
+174|L'homme se rase ou se raccourcit les cheveux, la femme en coupe la longueur d'une phalange. L'Omra est alors terminée.|Men shave or trim their hair, women cut a fingertip's length. The Umrah is then complete.
+175|Où se mettre en ihram ?|Where do you enter ihram?
+176|Médine / Djeddah|Madinah / Jeddah
+177|Djeddah / Médine|Jeddah / Madinah
+178|Commence par|Starts with
+179|Médine|Madinah
+180|La Mecque|Makkah
+181|À Dhou al-Houlayfa (Abyar Ali), en quittant Médine|At Dhul Hulayfah (Abyar Ali), when leaving Madinah
+182|Dans l'avion, avant de passer le miqat|On the plane, before passing the miqat
+183|Retour|Return
+184|De l'aéroport de Djeddah|From Jeddah airport
+185|De l'aéroport de Médine|From Madinah airport
+186|Convient à|Suits
+187|Ceux qui veulent se reposer avant d'accomplir l'Omra|Those who want to rest before performing Umrah
+188|Ceux qui veulent accomplir l'Omra dès l'arrivée|Those who want to perform Umrah on arrival
+189|La valise du pèlerin|The pilgrim's bag
+190|Dans le bagage à main|In your hand luggage
+191|Passeport, visa et billet|Passport, visa and ticket
+192|Certificat de vaccination|Vaccination certificate
+193|Vos médicaments quotidiens avec l'ordonnance|Your daily medication with the prescription
+194|La tenue d'ihram si votre vol arrive d'abord à Djeddah|Ihram garments if your flight arrives in Jeddah first
+195|Un chargeur de téléphone et quelques riyals|A phone charger and some riyals
+196|Dans la grande valise|In your main suitcase
+197|Des chaussures confortables déjà portées|Comfortable shoes you have already worn in
+198|Des vêtements légers en coton|Light cotton clothes
+199|Savon et crème sans parfum pour la période d'ihram|Unscented soap and cream for the ihram period
+200|Un parapluie et de la crème solaire|An umbrella and sunscreen
+201|Un petit sac pour vos chaussures dans le Haram|A small bag for your shoes inside the Haram
+202|Santé|Health
+203|Vaccin contre la méningite ACYW, au moins 10 jours avant l'arrivée|ACYW meningitis vaccine, at least 10 days before arrival
+204|Le vaccin conjugué est valable 5 ans, le polysaccharidique 3 ans|The conjugate vaccine is valid for 5 years, the polysaccharide one for 3 years
+205|Consultez votre médecin avant le départ en cas de diabète, de maladie cardiaque ou de grossesse|See your doctor before travelling if you have diabetes or heart disease, or if you are pregnant
+206|Buvez de l'eau régulièrement, même sans soif|Drink water regularly, even when you are not thirsty
+207|Prenez assez de médicaments pour tout le séjour et quelques jours de plus|Take enough medication for the whole stay and a few extra days
+208|Évitez le tawaf aux heures les plus chaudes|Avoid tawaf during the hottest hours
+209|Calendrier de préparation|Preparation timeline
+210|2 mois|2 months
+211|Avant le départ|Before departure
+212|Vérifiez la validité du passeport et choisissez votre départ.|Check your passport's validity and choose your departure.
+213|1 mois|1 month
+214|Remettez les documents et faites le vaccin.|Hand in your documents and get vaccinated.
+215|1 semaine|1 week
+216|Imprimez les documents, préparez la valise et activez la carte SIM.|Print your documents, pack your bag and activate your SIM card.
+217|Jour J|The day
+218|Le voyage|Travel
+219|Soyez à l'aéroport à l'heure indiquée par l'agence.|Be at the airport at the time given by the agency.
+220|À Médine|In Madinah
+221|La prière à la mosquée du Prophète et le salut au Prophète ﷺ|Praying in the Prophet's Mosque and greeting the Prophet ﷺ
+222|La visite de la Rawda sur rendez-vous, avec l'application Nusuk|Visiting the Rawdah by appointment, through the Nusuk app
+223|La mosquée de Quba, et y prier|Quba Mosque, and praying there
+224|Le mont Ouhoud et le cimetière des martyrs|Mount Uhud and the martyrs' cemetery
+225|La mosquée des deux Qiblas|The Mosque of the Two Qiblas
+226|Prêt à choisir votre départ ?|Ready to choose your departure?
+228|Dates et prix|Dates and prices
+229|Rue Ajyad Al Sad, à 700 mètres du Haram. Départs de Chaabane à Chawwal avec Air Algérie, et quatre types de chambres. Repas en option.|Ajyad Al Sad Street, 700 metres from the Haram. Departures from Shaaban to Shawwal with Air Algérie, and four room types. Meals optional.
+230|Le plus proche du Haram dans nos programmes : 300 mètres. Programme de 15 jours avec vol direct, 3 nuits à Médine et 11 nuits à La Mecque. Le prix final comprend l'encadrement religieux et médical et les visites.|The closest to the Haram in our programmes: 300 metres. A 15-day programme with a direct flight, 3 nights in Madinah and 11 nights in Makkah. The final price includes religious and medical supervision and the visits.
+231|L'option économique pour la fin du Ramadan : 15 jours avec vol direct, 3 nuits à Médine et 11 nuits à La Mecque, en chambre quintuple.|A budget option for late Ramadan: 15 days with a direct flight, 3 nights in Madinah and 11 nights in Makkah, in a quintuple room.
+232|Les hôtels à La Mecque|Hotels in Makkah
+233|Les hôtels de nos programmes actuels. Comparez la distance et le prix, puis choisissez votre départ.|The hotels in our current programmes. Compare distance and price, then choose your departure.
+234|Quelle chambre vous convient ?|Which room suits you?
+235|Quintuple|Quintuple
+236|Cinq lits, le prix le plus bas par personne.|Five beds, the lowest price per person.
+237|Quadruple|Quadruple
+238|Quatre lits, idéale pour une famille ou un groupe d'amis.|Four beds, ideal for a family or a group of friends.
+239|Triple|Triple
+240|Trois lits, un équilibre entre confort et prix.|Three beds, a balance between comfort and price.
+241|Double|Double
+242|Pour deux personnes, plus d'intimité et de calme.|For two people, more privacy and quiet.
+243|Vous cherchez un autre hôtel ?|Looking for another hotel?
+244|Nous réservons votre hôtel à La Mecque ou à Médine, avec ou sans le programme Omra.|We book your hotel in Makkah or Madinah, with or without the Umrah programme.
+246|Comparaison rapide|Quick comparison
+247|Rawaat Al Shoumoukh|Rawaat Al Shoumoukh
+248|Manazil Ajyad|Manazil Ajyad
+249|Makarem Mina|Makarem Mina
+250|Distance du Haram|Distance from the Haram
+253|À demander à l'agence|Ask the agency
+254|Saisons|Seasons
+256|Ramadan|Ramadan
+257|Chambres|Rooms
+260|À partir de|From
+265|Départ|Departure
+266|Durée et trajet|Duration and route
+267|Chaabane|Shaaban
+268|Chambre quintuple|Quintuple room
+269|Chambre quadruple|Quadruple room
+271|Chambre triple|Triple room
+273|Chambre double|Double room
+275|Début Ramadan|Early Ramadan
+279|Mi-Ramadan|Mid-Ramadan
+280|Fin Ramadan|Late Ramadan
+285|Chawwal|Shawwal
+292|Réserver l'hôtel seul|Book a hotel only
+293|Omra VIP avec l'hôtel de votre choix|VIP Umrah with the hotel of your choice
+294|Omra Chaabane, Ramadan et Chawwal 1448|Umrah for Shaaban, Ramadan and Shawwal 1448
+295|Départs de l'aéroport d'Alger du 31 janvier au 14 mars 2027, à partir de {prix_min} par personne.|Departures from Algiers airport from 31 January to 14 March 2027, from {prix_min} per person.
+296|Quand voulez-vous partir ?|When would you like to travel?
+297|Les hôtels de La Mecque dans nos programmes, selon la distance et le budget.|The Makkah hotels in our programmes, by distance and budget.
+298|Vous choisissez la date et l'hôtel, nous organisons un voyage sur mesure.|You choose the date and the hotel, we arrange a tailor-made trip.
+299|Autres services|Other services
+300|Toutes les compagnies, régulières et low-cost, en Algérie et à l'étranger.|All airlines, full-service and low-cost, within Algeria and abroad.
+301|À La Mecque et à Médine, même sans le programme complet.|In Makkah and Madinah, even without the full programme.
+302|Réservation de places dans le train rapide entre La Mecque et Médine.|Seat booking on the high-speed train between Makkah and Madinah.
+303|Restez en contact avec votre famille pendant tout le voyage.|Stay in touch with your family throughout the trip.
+304|Comment réserver ?|How do you book?
+305|Le tawaf autour de la Kaaba vu du ciel|Tawaf around the Kaaba from above
+307|par personne.|per person.
+308|Saison|Season
+309|Tous|All
+310|Hôtel à La Mecque|Hotel in Makkah
+311|Trajet|Route
+312|Budget par personne|Budget per person
+317|Rechercher|Search
+318|Avant l'affluence du Ramadan.|Before the Ramadan crowds.
+320|Au début, au milieu ou à la fin du mois.|Early, mid or late in the month.
+321|Après l'Aïd el-Fitr.|After Eid al-Fitr.
+325|Découvrir l'Omra VIP|Discover VIP Umrah
+326|Visa|Visa
+327|Procédure|Procedure
+328|Durée de séjour|Length of stay
+329|Validité du passeport|Passport validity
+330|Électronique|Electronic
+331|Selon le programme|Depending on the programme
+332|6 mois après le retour|6 months after return
+333|Documents et conditions|Documents and conditions
+334|Selon le cas|Depending on the case
+335|6 mois|6 months
+336|21 ou 120 jours|21 or 120 days
+337|Valable pendant tout le séjour|Valid for the whole stay
+339|3 mois après l'arrivée|3 months from arrival
+340|10 ou 30 jours|10 or 30 days
+341|Dossier, rendez-vous et empreintes|File, appointment and fingerprints
+343|3 mois après le retour|3 months after return
+344|Que pouvez-vous choisir ?|What can you choose?
+345|La date|The date
+346|En dehors des dates des départs en groupe|Outside the group departure dates
+347|Hôtel|Hotel
+348|La catégorie et la distance du Haram|The category and the distance from the Haram
+349|Durée|Duration
+350|Le nombre de nuits dans chaque ville|The number of nights in each city
+351|Chambre|Room
+352|Double, triple, quadruple ou plus|Double, triple, quadruple or larger
+353|Médine d'abord ou La Mecque d'abord|Madinah first or Makkah first
+354|Le groupe|The group
+355|Couple, famille ou amis|Couple, family or friends
+356|Voyage en groupe ou VIP ?|Group trip or VIP?
+357|Voyage en groupe|Group trip
+358|VIP sur demande|VIP on request
+359|Dates fixes|Fixed dates
+360|Au choix|Your choice
+361|L'hôtel du programme|The programme hotel
+362|Prix|Price
+363|Affiché sur le site|Shown on the website
+364|Offre personnalisée après étude de la demande|A personal quote once we have studied your request
+365|Ceux qui cherchent le meilleur prix|Those looking for the best price
+366|Ceux qui ont une date ou un hôtel précis|Those with a specific date or hotel
+367|Comment préparons-nous votre offre ?|How do we prepare your quote?
+368|Vous envoyez votre demande|You send your request
+369|Remplissez le formulaire : date, hôtel et nombre de pèlerins.|Fill in the form: date, hotel and number of pilgrims.
+370|Nous cherchons la meilleure solution|We look for the best option
+371|Les vols et les hôtels disponibles à votre date.|The flights and hotels available on your date.
+372|Vous recevez l'offre|You receive the quote
+373|Le prix et le programme par WhatsApp, et vous pouvez demander des changements.|The price and programme via WhatsApp, and you can ask for changes.
+374|Nous confirmons la réservation|We confirm the booking
+375|Nous réunissons les documents et lançons la demande de visa.|We collect the documents and start the visa procedure.
+376|Pour recevoir une offre précise|To get an accurate quote
+377|Donnez deux dates possibles, car le prix des vols change d'un jour à l'autre|Give two possible dates, as flight prices change from day to day
+378|Indiquez l'âge des enfants|Mention the children's ages
+379|Dites-nous si une personne âgée ou en fauteuil roulant vous accompagne|Tell us if an elderly person or a wheelchair user is travelling with you
+380|Donnez un budget approximatif par personne|Give an approximate budget per person
+381|Demandez votre offre|Request your quote
+383|Je souhaite une Omra VIP sur demande|I would like a VIP Umrah on request
+384|Date de voyage souhaitée|Preferred travel date
+385|Catégorie d'hôtel|Hotel category
+386|5 étoiles|5 stars
+387|4 étoiles|4 stars
+388|3 étoiles|3 stars
+389|Un hôtel précis, indiqué dans les remarques|A specific hotel, given in the notes
+390|Nuits à La Mecque|Nights in Makkah
+391|Nuits à Médine|Nights in Madinah
+392|Nombre d'adultes|Number of adults
+393|Nombre d'enfants|Number of children
+394|Remarques|Notes
+395|Avec Air Algérie depuis l'aéroport d'Alger. L'hôtel se trouve rue Ajyad Al Sad, à 700 mètres du Haram. Prix par personne selon la chambre.|With Air Algérie from Algiers airport. The hotel is on Ajyad Al Sad Street, 700 metres from the Haram. Price per person depending on the room.
+396|15 jours, vol direct, 3 nuits à Médine et 11 nuits à La Mecque. Prix final par personne.|15 days, direct flight, 3 nights in Madinah and 11 nights in Makkah. Final price per person.
+397|Fin Ramadan, 15 jours, vol direct, 3 nuits à Médine et 11 nuits à La Mecque.|Late Ramadan, 15 days, direct flight, 3 nights in Madinah and 11 nights in Makkah.
+398|Passeport biométrique valable au moins 6 mois après la date de retour|Biometric passport valid for at least 6 months after the return date
+399|Photo d'identité récente sur fond blanc|Recent ID photo on a white background
+400|Certificat de vaccination contre la méningite (ACYW), au moins 10 jours avant l'arrivée|Meningitis vaccination certificate (ACYW), at least 10 days before arrival
+401|Pour les enfants : passeport individuel, acte de naissance, et autorisation parentale si l'enfant voyage sans l'un de ses parents|For children: their own passport, birth certificate, and parental consent if travelling without one of the parents
+402|Départs Omra 1448 / 2027|Umrah departures 1448 / 2027
+403|{nb} programmes depuis l'aéroport d'Alger entre le 31 janvier et le 14 mars 2027, à partir de {prix_min} par personne.|{nb} programmes from Algiers airport between 31 January and 14 March 2027, from {prix_min} per person.
+404|Aucun départ ne correspond à ces choix. Changez l'hôtel ou le budget.|No departure matches these choices. Change the hotel or the budget.
+405|Médine d'abord ou La Mecque d'abord ?|Madinah first or Makkah first?
+406|Le trajet est indiqué pour chaque départ. Voici la différence.|The route is shown for each departure. Here is the difference.
+407|Le prix varie selon le nombre de personnes dans la chambre.|The price depends on the number of people in the room.
+408|Documents demandés|Required documents
+411|Choisissez votre départ|Choose your departure
+412|Omra sur demande|Umrah on request
+413|Tous les départs disponibles (|All available departures (
+415|Détails|Details
+416|Omra début Ramadan, 7 février|Early Ramadan Umrah, 7 February
+422|Repas à La Mecque, petit-déjeuner et dîner|Meals in Makkah, breakfast and dinner
+423|Enfant avec lit|Child with a bed
+424|Prix adulte moins|Adult price minus
+425|Enfant sans lit, moins de 12 ans|Child without a bed, under 12
+426|Bébé, moins de 2 ans|Infant, under 2
+427|Autres hôtels|Other hotels
+428|Plus proches du Haram, ou à un prix plus bas.|Closer to the Haram, or at a lower price.

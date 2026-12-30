@@ -196,3 +196,4 @@ table.t{width:100%;border-collapse:collapse;font-size:14px}
 @media (max-width:820px){.side nav a{padding:12px}
 [dir=rtl] .side{inset:0 0 0 auto;transform:translateX(105%)}[dir=rtl] .side.on{transform:none}
 [dir=rtl] .row.srow{padding:10px 10px 10px 40px}[dir=rtl] .srow .del{right:auto;left:4px}}
+.tar{font-weight:600;margin-bottom:10px;line-height:1.6}.tr1 textarea{min-height:58px;font-family:X,system-ui,sans-serif}
